@@ -1,0 +1,61 @@
+[0.015s] Invoking command in '/home/user/ros2_ws/build/basics_ros2_multithreading': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/basics_ros2_multithreading -- -j8 -l8
+[0.040s] -- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.173s] -- Found rclcpp: 16.0.8 (/opt/ros/humble/share/rclcpp/cmake)
+[0.211s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.214s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.220s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.232s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.248s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.310s] -- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.311s] -- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.494s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.661s] -- Found sensor_msgs: 4.2.3 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.793s] -- Found std_srvs: 4.2.3 (/opt/ros/humble/share/std_srvs/cmake)
+[0.810s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.845s] -- Found ament_lint_auto: 0.12.10 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.921s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.921s] -- Configured cppcheck include dirs: /home/user/ros2_ws/src/basics_ros2_multithreading/include
+[0.921s] -- Configured cppcheck exclude dirs and/or files: 
+[0.921s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.922s] -- Added test 'lint_cmake' to check CMake code style
+[0.922s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.923s] -- Added test 'uncrustify' to check C / C++ code style
+[0.923s] -- Configured uncrustify additional arguments: 
+[0.924s] -- Added test 'xmllint' to check XML markup files
+[0.925s] -- Configuring done
+[0.956s] -- Generating done
+[0.959s] -- Build files have been written to: /home/user/ros2_ws/build/basics_ros2_multithreading
+[0.990s] [35m[1mConsolidate compiler generated dependencies of target function[0m
+[0.991s] [35m[1mConsolidate compiler generated dependencies of target function2[0m
+[0.991s] [35m[1mConsolidate compiler generated dependencies of target callback_spinonce_function[0m
+[0.991s] [35m[1mConsolidate compiler generated dependencies of target plant_detector[0m
+[0.991s] [35m[1mConsolidate compiler generated dependencies of target callback_function[0m
+[1.003s] [  8%] [32mBuilding CXX object CMakeFiles/plant_detector_multithreading.dir/src/plant_detector_multithreading.cpp.o[0m
+[1.016s] [ 16%] [32mBuilding CXX object CMakeFiles/function.dir/src/function.cpp.o[0m
+[1.019s] [ 33%] [32mBuilding CXX object CMakeFiles/callback_function.dir/src/callback_function.cpp.o[0m
+[1.019s] [ 33%] [32mBuilding CXX object CMakeFiles/function2.dir/src/function2.cpp.o[0m
+[1.021s] [ 41%] [32mBuilding CXX object CMakeFiles/callback_spinonce_function.dir/src/callback_spinonce_function.cpp.o[0m
+[1.026s] [ 50%] [32mBuilding CXX object CMakeFiles/plant_detector.dir/src/plant_detector.cpp.o[0m
+[1.507s] [01m[K/home/user/ros2_ws/src/basics_ros2_multithreading/src/plant_detector_multithreading.cpp:4:10:[m[K [01;31m[Kfatal error: [m[Kstd_srvs/srv/trigger.hpp: No such file or directory
+[1.508s]     4 | #include [01;31m[K<std_srvs/srv/trigger.hpp>[m[K
+[1.508s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.508s] compilation terminated.
+[1.511s] gmake[2]: *** [CMakeFiles/plant_detector_multithreading.dir/build.make:76: CMakeFiles/plant_detector_multithreading.dir/src/plant_detector_multithreading.cpp.o] Error 1
+[1.511s] gmake[1]: *** [CMakeFiles/Makefile2:277: CMakeFiles/plant_detector_multithreading.dir/all] Error 2
+[1.511s] gmake[1]: *** Waiting for unfinished jobs....
+[4.478s] [ 58%] [32m[1mLinking CXX executable callback_spinonce_function[0m
+[4.599s] [ 58%] Built target callback_spinonce_function
+[4.637s] [ 66%] [32m[1mLinking CXX executable function[0m
+[4.760s] [ 75%] [32m[1mLinking CXX executable function2[0m
+[4.768s] [ 75%] Built target function
+[4.868s] [ 75%] Built target function2
+[5.122s] [01m[K/home/user/ros2_ws/src/basics_ros2_multithreading/src/plant_detector.cpp:[m[K In member function '[01m[Kvoid PlantDetectorNode::detect_plants_callback(std::shared_ptr<std_srvs::srv::Trigger_Request_<std::allocator<void> > >, std::shared_ptr<std_srvs::srv::Trigger_Response_<std::allocator<void> > >)[m[K':
+[5.123s] [01m[K/home/user/ros2_ws/src/basics_ros2_multithreading/src/plant_detector.cpp:114:88:[m[K [01;35m[Kwarning: [m[Kunused parameter '[01m[Krequest[m[K' [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.123s]   114 |     void detect_plants_callback([01;35m[Kconst std::shared_ptr<std_srvs::srv::Trigger::Request> request[m[K,
+[5.123s]       |                                 [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[5.161s] [ 83%] [32m[1mLinking CXX executable callback_function[0m
+[5.277s] [ 83%] Built target callback_function
+[12.119s] [ 91%] [32m[1mLinking CXX executable plant_detector[0m
+[12.736s] [ 91%] Built target plant_detector
+[12.737s] gmake: *** [Makefile:146: all] Error 2
+[12.740s] Invoked command in '/home/user/ros2_ws/build/basics_ros2_multithreading' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/basics_ros2_multithreading -- -j8 -l8

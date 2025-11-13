@@ -1,0 +1,45 @@
+[0.182s] Invoking command in '/home/user/ros2_ws/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake /home/user/ros2_ws/src/custom_interfaces -DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/custom_interfaces
+[10.991s] -- The C compiler identification is GNU 11.4.0
+[14.274s] -- The CXX compiler identification is GNU 11.4.0
+[14.576s] -- Detecting C compiler ABI info
+[14.831s] -- Detecting C compiler ABI info - done
+[14.838s] -- Check for working C compiler: /usr/bin/cc - skipped
+[14.839s] -- Detecting C compile features
+[14.964s] -- Detecting C compile features - done
+[14.971s] -- Detecting CXX compiler ABI info
+[15.218s] -- Detecting CXX compiler ABI info - done
+[15.226s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[15.226s] -- Detecting CXX compile features
+[15.227s] -- Detecting CXX compile features - done
+[15.243s] -- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)
+[15.838s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[16.227s] -- Found rclcpp: 16.0.8 (/opt/ros/humble/share/rclcpp/cmake)
+[16.625s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[16.644s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[16.671s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[16.831s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[16.881s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[17.188s] -- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[17.279s] -- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[19.195s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[19.242s] -- Found FastRTPS: /opt/ros/humble/include  
+[19.318s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[19.353s] -- Looking for pthread.h
+[20.518s] -- Looking for pthread.h - found
+[20.518s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[20.586s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[20.587s] -- Found Threads: TRUE  
+[20.823s] -- Found geometry_msgs: 4.2.3 (/opt/ros/humble/share/geometry_msgs/cmake)
+[20.887s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[21.025s] -- Found ament_lint_auto: 0.12.10 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[21.417s] [31mCMake Error at /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:229 (message):
+[21.417s]   Packages installing interfaces must include
+[21.417s]   '<member_of_group>rosidl_interface_packages</member_of_group>' in their
+[21.417s]   package.xml
+[21.417s] Call Stack (most recent call first):
+[21.418s]   CMakeLists.txt:27 (rosidl_generate_interfaces)
+[21.418s] 
+[21.418s] [0m
+[21.418s] -- Configuring incomplete, errors occurred!
+[21.418s] See also "/home/user/ros2_ws/build/custom_interfaces/CMakeFiles/CMakeOutput.log".
+[21.428s] Invoked command in '/home/user/ros2_ws/build/custom_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake /home/user/ros2_ws/src/custom_interfaces -DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/custom_interfaces

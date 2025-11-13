@@ -1,0 +1,73 @@
+[0.133s] Invoking command in '/home/user/ros2_ws/build/basics_ros2_multithreading': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake /home/user/ros2_ws/src/basics_ros2_multithreading -DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/basics_ros2_multithreading
+[9.138s] -- The C compiler identification is GNU 11.4.0
+[12.144s] -- The CXX compiler identification is GNU 11.4.0
+[12.338s] -- Detecting C compiler ABI info
+[12.538s] -- Detecting C compiler ABI info - done
+[12.545s] -- Check for working C compiler: /usr/bin/cc - skipped
+[12.546s] -- Detecting C compile features
+[12.618s] -- Detecting C compile features - done
+[12.623s] -- Detecting CXX compiler ABI info
+[12.879s] -- Detecting CXX compiler ABI info - done
+[12.887s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[12.887s] -- Detecting CXX compile features
+[12.888s] -- Detecting CXX compile features - done
+[12.904s] -- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)
+[13.479s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[13.693s] -- Found rclcpp: 16.0.8 (/opt/ros/humble/share/rclcpp/cmake)
+[14.038s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[14.058s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[14.086s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[14.175s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[14.225s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[14.386s] -- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[14.398s] -- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[15.700s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[15.749s] -- Found FastRTPS: /opt/ros/humble/include  
+[15.827s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[15.918s] -- Looking for pthread.h
+[16.447s] -- Looking for pthread.h - found
+[16.447s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[16.518s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[16.519s] -- Found Threads: TRUE  
+[16.755s] -- Found ament_lint_auto: 0.12.10 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[16.978s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[16.978s] -- Configured cppcheck include dirs: 
+[16.978s] -- Configured cppcheck exclude dirs and/or files: 
+[16.979s] -- Added test 'flake8' to check Python code syntax and style conventions
+[16.981s] -- Added test 'lint_cmake' to check CMake code style
+[16.982s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[16.984s] -- Added test 'uncrustify' to check C / C++ code style
+[16.984s] -- Configured uncrustify additional arguments: 
+[16.985s] -- Added test 'xmllint' to check XML markup files
+[16.988s] -- Configuring done
+[16.999s] -- Generating done
+[17.001s] -- Build files have been written to: /home/user/ros2_ws/build/basics_ros2_multithreading
+[17.012s] Invoked command in '/home/user/ros2_ws/build/basics_ros2_multithreading' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake /home/user/ros2_ws/src/basics_ros2_multithreading -DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/basics_ros2_multithreading
+[17.014s] Invoking command in '/home/user/ros2_ws/build/basics_ros2_multithreading': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/basics_ros2_multithreading -- -j8 -l8
+[17.064s] [ 50%] [32mBuilding CXX object CMakeFiles/function.dir/src/function.cpp.o[0m
+[23.991s] [100%] [32m[1mLinking CXX executable function[0m
+[24.374s] [100%] Built target function
+[24.384s] Invoked command in '/home/user/ros2_ws/build/basics_ros2_multithreading' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/basics_ros2_multithreading -- -j8 -l8
+[24.424s] Invoking command in '/home/user/ros2_ws/build/basics_ros2_multithreading': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/basics_ros2_multithreading
+[24.431s] -- Install configuration: ""
+[24.431s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/lib/basics_ros2_multithreading/function
+[24.432s] -- Set runtime path of "/home/user/ros2_ws/install/basics_ros2_multithreading/lib/basics_ros2_multithreading/function" to ""
+[24.432s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/launch
+[24.432s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/launch/callback_function.launch.py
+[24.432s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/launch/plant_detector.launch.py
+[24.432s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/ament_index/resource_index/package_run_dependencies/basics_ros2_multithreading
+[24.432s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/ament_index/resource_index/parent_prefix_path/basics_ros2_multithreading
+[24.432s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/environment/ament_prefix_path.sh
+[24.433s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/environment/ament_prefix_path.dsv
+[24.433s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/environment/path.sh
+[24.433s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/environment/path.dsv
+[24.433s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/local_setup.bash
+[24.433s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/local_setup.sh
+[24.433s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/local_setup.zsh
+[24.433s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/local_setup.dsv
+[24.434s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/package.dsv
+[24.434s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/ament_index/resource_index/packages/basics_ros2_multithreading
+[24.434s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/cmake/basics_ros2_multithreadingConfig.cmake
+[24.434s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/cmake/basics_ros2_multithreadingConfig-version.cmake
+[24.434s] -- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/package.xml
+[24.436s] Invoked command in '/home/user/ros2_ws/build/basics_ros2_multithreading' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/basics_ros2_multithreading

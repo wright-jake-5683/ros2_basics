@@ -1,0 +1,100 @@
+[0.016s] Invoking command in '/home/user/ros2_ws/build/mars_rover_systems': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/mars_rover_systems -- -j8 -l8
+[0.041s] -- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.178s] -- Found rclcpp: 16.0.8 (/opt/ros/humble/share/rclcpp/cmake)
+[0.213s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.216s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.222s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.234s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.250s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.313s] -- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.315s] -- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.502s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.669s] -- Found sensor_msgs: 4.2.3 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.801s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.831s] -- Found ament_lint_auto: 0.12.10 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.906s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.907s] -- Configured cppcheck include dirs: /home/user/ros2_ws/src/mars_rover_systems/include
+[0.907s] -- Configured cppcheck exclude dirs and/or files: 
+[0.907s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.908s] -- Added test 'lint_cmake' to check CMake code style
+[0.909s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.910s] -- Added test 'uncrustify' to check C / C++ code style
+[0.910s] -- Configured uncrustify additional arguments: 
+[0.910s] -- Added test 'xmllint' to check XML markup files
+[0.911s] -- Configuring done
+[0.943s] -- Generating done
+[0.946s] -- Build files have been written to: /home/user/ros2_ws/build/mars_rover_systems
+[0.976s] [35m[1mConsolidate compiler generated dependencies of target subscriber_obstacle_detector_executable[0m
+[0.976s] [35m[1mConsolidate compiler generated dependencies of target publish_mars_rover_move_executable[0m
+[0.977s] [35m[1mConsolidate compiler generated dependencies of target heartbeat_executable_node[0m
+[0.978s] [35m[1mConsolidate compiler generated dependencies of target heartbeat_executable[0m
+[0.979s] [35m[1mConsolidate compiler generated dependencies of target publish_mars_rover_signal_handlers_executable[0m
+[0.988s] [  7%] [32mBuilding CXX object CMakeFiles/plant_detector_lib.dir/src/plant_detector.cpp.o[0m
+[1.001s] [ 14%] [32mBuilding CXX object CMakeFiles/subscriber_obstacle_detector_executable.dir/src/subscriber_obstacle_detector.cpp.o[0m
+[1.004s] [ 21%] [32mBuilding CXX object CMakeFiles/publish_mars_rover_move_executable.dir/src/publish_mars_rover_move.cpp.o[0m
+[1.005s] [ 28%] [32mBuilding CXX object CMakeFiles/heartbeat_executable.dir/src/heartbeat.cpp.o[0m
+[1.005s] [ 35%] [32mBuilding CXX object CMakeFiles/heartbeat_executable_node.dir/src/heartbeat_node.cpp.o[0m
+[1.006s] [ 42%] [32mBuilding CXX object CMakeFiles/publish_mars_rover_signal_handlers_executable.dir/src/publish_mars_rover_signal_handlers.cpp.o[0m
+[4.075s] [01m[K/home/user/ros2_ws/src/mars_rover_systems/src/publish_mars_rover_signal_handlers.cpp:[m[K In function '[01m[Kvoid signal_handler(int)[m[K':
+[4.075s] [01m[K/home/user/ros2_ws/src/mars_rover_systems/src/publish_mars_rover_signal_handlers.cpp:40:25:[m[K [01;35m[Kwarning: [m[Kunused parameter '[01m[Ksignum[m[K' [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.075s]    40 | void signal_handler([01;35m[Kint signum[m[K)
+[4.075s]       |                     [01;35m[K~~~~^~~~~~[m[K
+[4.210s] [ 50%] [32m[1mLinking CXX executable heartbeat_executable[0m
+[4.326s] [ 50%] Built target heartbeat_executable
+[4.513s] [ 57%] [32m[1mLinking CXX executable heartbeat_executable_node[0m
+[4.678s] [ 57%] Built target heartbeat_executable_node
+[4.952s] In file included from [01m[K/home/user/ros2_ws/src/mars_rover_systems/src/plant_detector.cpp:1[m[K:
+[4.952s] [01m[K/home/user/ros2_ws/src/mars_rover_systems/include/mars_rover_systems/plant_detector.hpp:[m[K In constructor '[01m[KPlantDetector::PlantDetector(const string&)[m[K':
+[4.952s] [01m[K/home/user/ros2_ws/src/mars_rover_systems/include/mars_rover_systems/plant_detector.hpp:67:14:[m[K [01;35m[Kwarning: [m[K'[01m[KPlantDetector::device_[m[K' will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[4.952s]    67 |   DeviceType [01;35m[Kdevice_[m[K;
+[4.953s]       |              [01;35m[K^~~~~~~[m[K
+[4.953s] [01m[K/home/user/ros2_ws/src/mars_rover_systems/include/mars_rover_systems/plant_detector.hpp:63:8:[m[K [01;35m[Kwarning: [m[K  '[01m[Kbool PlantDetector::model_loaded_[m[K' [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[4.953s]    63 |   bool [01;35m[Kmodel_loaded_[m[K;
+[4.953s]       |        [01;35m[K^~~~~~~~~~~~~[m[K
+[4.953s] [01m[K/home/user/ros2_ws/src/mars_rover_systems/src/plant_detector.cpp:14:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[4.953s]    14 | [01;35m[KPlantDetector[m[K::PlantDetector(const std::string &model_path)
+[4.953s]       | [01;35m[K^~~~~~~~~~~~~[m[K
+[5.477s] [ 64%] [32m[1mLinking CXX static library libplant_detector_lib.a[0m
+[6.288s] [ 71%] [32m[1mLinking CXX executable publish_mars_rover_signal_handlers_executable[0m
+[6.390s] [ 78%] [32m[1mLinking CXX executable publish_mars_rover_move_executable[0m
+[6.493s] [ 78%] Built target publish_mars_rover_signal_handlers_executable
+[6.577s] [ 78%] Built target publish_mars_rover_move_executable
+[10.972s] [ 85%] [32m[1mLinking CXX executable subscriber_obstacle_detector_executable[0m
+[11.644s] [ 85%] Built target subscriber_obstacle_detector_executable
+[20.859s] [ 85%] Built target plant_detector_lib
+[20.879s] [ 92%] [32mBuilding CXX object CMakeFiles/plant_detector_node_executable.dir/src/plant_detector_node.cpp.o[0m
+[30.849s] [100%] [32m[1mLinking CXX executable plant_detector_node_executable[0m
+[48.563s] [100%] Built target plant_detector_node_executable
+[48.573s] Invoked command in '/home/user/ros2_ws/build/mars_rover_systems' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/mars_rover_systems -- -j8 -l8
+[48.643s] Invoking command in '/home/user/ros2_ws/build/mars_rover_systems': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/mars_rover_systems
+[48.650s] -- Install configuration: ""
+[48.650s] -- Installing: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/heartbeat_executable
+[48.651s] -- Set runtime path of "/home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/heartbeat_executable" to ""
+[48.651s] -- Installing: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/heartbeat_executable_node
+[48.651s] -- Set runtime path of "/home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/heartbeat_executable_node" to ""
+[48.652s] -- Installing: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/subscriber_obstacle_detector_executable
+[48.659s] -- Set runtime path of "/home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/subscriber_obstacle_detector_executable" to ""
+[48.660s] -- Installing: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/publish_mars_rover_move_executable
+[48.662s] -- Set runtime path of "/home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/publish_mars_rover_move_executable" to ""
+[48.662s] -- Installing: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/publish_mars_rover_signal_handlers_executable
+[48.665s] -- Set runtime path of "/home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/publish_mars_rover_signal_handlers_executable" to ""
+[48.665s] -- Installing: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/plant_detector_node_executable
+[48.672s] -- Set runtime path of "/home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/plant_detector_node_executable" to ""
+[48.673s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems//launch
+[48.673s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems//launch/two_rover_heartbeat.launch.py
+[48.673s] -- Installing: /home/user/ros2_ws/install/mars_rover_systems/share/ament_index/resource_index/package_run_dependencies/mars_rover_systems
+[48.673s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/ament_index/resource_index/parent_prefix_path/mars_rover_systems
+[48.673s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/environment/ament_prefix_path.sh
+[48.673s] -- Installing: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/environment/ament_prefix_path.dsv
+[48.673s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/environment/path.sh
+[48.673s] -- Installing: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/environment/path.dsv
+[48.673s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/local_setup.bash
+[48.673s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/local_setup.sh
+[48.673s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/local_setup.zsh
+[48.674s] -- Installing: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/local_setup.dsv
+[48.674s] -- Installing: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/package.dsv
+[48.674s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/ament_index/resource_index/packages/mars_rover_systems
+[48.674s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/cmake/mars_rover_systemsConfig.cmake
+[48.674s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/cmake/mars_rover_systemsConfig-version.cmake
+[48.674s] -- Installing: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/package.xml
+[48.676s] Invoked command in '/home/user/ros2_ws/build/mars_rover_systems' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/mars_rover_systems

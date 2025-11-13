@@ -1,0 +1,67 @@
+[0.128s] Invoking command in '/home/user/ros2_ws/build/topics_quiz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake /home/user/ros2_ws/src/topics_quiz -DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/topics_quiz
+[9.096s] -- The C compiler identification is GNU 11.4.0
+[12.899s] -- The CXX compiler identification is GNU 11.4.0
+[13.198s] -- Detecting C compiler ABI info
+[13.398s] -- Detecting C compiler ABI info - done
+[13.406s] -- Check for working C compiler: /usr/bin/cc - skipped
+[13.406s] -- Detecting C compile features
+[13.467s] -- Detecting C compile features - done
+[13.472s] -- Detecting CXX compiler ABI info
+[13.736s] -- Detecting CXX compiler ABI info - done
+[13.745s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[13.745s] -- Detecting CXX compile features
+[13.745s] -- Detecting CXX compile features - done
+[13.754s] -- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)
+[14.572s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[15.048s] -- Found rclcpp: 16.0.8 (/opt/ros/humble/share/rclcpp/cmake)
+[15.363s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[15.383s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[15.413s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[15.531s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[15.586s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[15.972s] -- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[16.056s] -- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[18.191s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[18.249s] -- Found FastRTPS: /opt/ros/humble/include  
+[18.345s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[18.409s] -- Looking for pthread.h
+[19.688s] -- Looking for pthread.h - found
+[19.688s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[19.772s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[19.775s] -- Found Threads: TRUE  
+[20.029s] -- Found sensor_msgs: 4.2.3 (/opt/ros/humble/share/sensor_msgs/cmake)
+[20.210s] -- Found nav_msgs: 4.2.3 (/opt/ros/humble/share/nav_msgs/cmake)
+[20.318s] -- Found ament_lint_auto: 0.12.10 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[20.592s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[20.592s] -- Configured cppcheck include dirs: 
+[20.592s] -- Configured cppcheck exclude dirs and/or files: 
+[20.594s] -- Added test 'flake8' to check Python code syntax and style conventions
+[20.595s] -- Added test 'lint_cmake' to check CMake code style
+[20.597s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[20.598s] -- Added test 'uncrustify' to check C / C++ code style
+[20.599s] -- Configured uncrustify additional arguments: 
+[20.600s] -- Added test 'xmllint' to check XML markup files
+[20.603s] -- Configuring done
+[20.610s] -- Generating done
+[20.611s] -- Build files have been written to: /home/user/ros2_ws/build/topics_quiz
+[20.620s] Invoked command in '/home/user/ros2_ws/build/topics_quiz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake /home/user/ros2_ws/src/topics_quiz -DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/topics_quiz
+[20.622s] Invoking command in '/home/user/ros2_ws/build/topics_quiz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/topics_quiz -- -j8 -l8
+[20.670s] Invoked command in '/home/user/ros2_ws/build/topics_quiz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/topics_quiz -- -j8 -l8
+[20.704s] Invoking command in '/home/user/ros2_ws/build/topics_quiz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/topics_quiz
+[20.712s] -- Install configuration: ""
+[20.713s] -- Installing: /home/user/ros2_ws/install/topics_quiz/share/ament_index/resource_index/package_run_dependencies/topics_quiz
+[20.713s] -- Installing: /home/user/ros2_ws/install/topics_quiz/share/ament_index/resource_index/parent_prefix_path/topics_quiz
+[20.713s] -- Installing: /home/user/ros2_ws/install/topics_quiz/share/topics_quiz/environment/ament_prefix_path.sh
+[20.714s] -- Installing: /home/user/ros2_ws/install/topics_quiz/share/topics_quiz/environment/ament_prefix_path.dsv
+[20.714s] -- Installing: /home/user/ros2_ws/install/topics_quiz/share/topics_quiz/environment/path.sh
+[20.714s] -- Installing: /home/user/ros2_ws/install/topics_quiz/share/topics_quiz/environment/path.dsv
+[20.714s] -- Installing: /home/user/ros2_ws/install/topics_quiz/share/topics_quiz/local_setup.bash
+[20.715s] -- Installing: /home/user/ros2_ws/install/topics_quiz/share/topics_quiz/local_setup.sh
+[20.715s] -- Installing: /home/user/ros2_ws/install/topics_quiz/share/topics_quiz/local_setup.zsh
+[20.715s] -- Installing: /home/user/ros2_ws/install/topics_quiz/share/topics_quiz/local_setup.dsv
+[20.715s] -- Installing: /home/user/ros2_ws/install/topics_quiz/share/topics_quiz/package.dsv
+[20.716s] -- Installing: /home/user/ros2_ws/install/topics_quiz/share/ament_index/resource_index/packages/topics_quiz
+[20.716s] -- Installing: /home/user/ros2_ws/install/topics_quiz/share/topics_quiz/cmake/topics_quizConfig.cmake
+[20.716s] -- Installing: /home/user/ros2_ws/install/topics_quiz/share/topics_quiz/cmake/topics_quizConfig-version.cmake
+[20.716s] -- Installing: /home/user/ros2_ws/install/topics_quiz/share/topics_quiz/package.xml
+[20.719s] Invoked command in '/home/user/ros2_ws/build/topics_quiz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/topics_quiz

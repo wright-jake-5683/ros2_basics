@@ -1,0 +1,8 @@
+[35m[1mConsolidate compiler generated dependencies of target publish_mars_rover_signal_handlers_executable[0m
+[35m[1mConsolidate compiler generated dependencies of target publish_mars_rover_move_executable[0m
+[  7%] [32mBuilding CXX object CMakeFiles/plant_detector_lib.dir/src/plant_detector.cpp.o[0m
+[ 21%] Built target heartbeat_executable
+[ 35%] Built target heartbeat_executable_node
+[ 50%] Built target subscriber_obstacle_detector_executable
+[ 64%] Built target publish_mars_rover_signal_handlers_executable
+[ 78%] Built target publish_mars_rover_move_executable

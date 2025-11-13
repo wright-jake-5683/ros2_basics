@@ -1,0 +1,11 @@
+[35m[1mConsolidate compiler generated dependencies of target autonomous_exploration_executable[0m
+[ 22%] Built target heartbeat_executable
+[ 22%] Built target plant_detector_lib
+[ 33%] Built target subscriber_obstacle_detector_executable
+[ 44%] Built target heartbeat_executable_node
+[ 55%] Built target publish_mars_rover_move_executable
+[ 66%] Built target publish_mars_rover_signal_handlers_executable
+[ 72%] [32mBuilding CXX object CMakeFiles/autonomous_exploration_executable.dir/src/autonomous_exploration.cpp.o[0m
+[35m[1mConsolidate compiler generated dependencies of target plant_detector_with_custom_interface_executable[0m
+[ 83%] Built target plant_detector_node_executable
+[ 94%] Built target plant_detector_with_custom_interface_executable

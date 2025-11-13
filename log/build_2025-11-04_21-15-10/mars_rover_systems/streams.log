@@ -1,0 +1,14 @@
+[0.015s] Invoking command in '/home/user/ros2_ws/build/mars_rover_systems': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/mars_rover_systems -- -j8 -l8
+[0.055s] [35m[1mConsolidate compiler generated dependencies of target heartbeat_executable[0m
+[0.073s] [ 50%] [32mBuilding CXX object CMakeFiles/heartbeat_executable.dir/src/heartbeat.cpp.o[0m
+[2.254s] [01m[K/home/user/ros2_ws/src/mars_rover_systems/src/heartbeat.cpp:[m[K In function '[01m[Kint main(int, char**)[m[K':
+[2.254s] [01m[K/home/user/ros2_ws/src/mars_rover_systems/src/heartbeat.cpp:28:14:[m[K [01;31m[Kerror: [m[Kexpected '[01m[K}[m[K' at end of input
+[2.254s]    28 |     return 0;
+[2.255s]       |              [01;31m[K^[m[K
+[2.255s] [01m[K/home/user/ros2_ws/src/mars_rover_systems/src/heartbeat.cpp:7:1:[m[K [01;36m[Knote: [m[Kto match this '[01m[K{[m[K'
+[2.255s]     7 | [01;36m[K{[m[K
+[2.255s]       | [01;36m[K^[m[K
+[2.661s] gmake[2]: *** [CMakeFiles/heartbeat_executable.dir/build.make:76: CMakeFiles/heartbeat_executable.dir/src/heartbeat.cpp.o] Error 1
+[2.662s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/heartbeat_executable.dir/all] Error 2
+[2.663s] gmake: *** [Makefile:146: all] Error 2
+[2.664s] Invoked command in '/home/user/ros2_ws/build/mars_rover_systems' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/mars_rover_systems -- -j8 -l8

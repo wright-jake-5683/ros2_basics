@@ -1,0 +1,327 @@
+[0.000000] (-) TimerEvent: {}
+[0.000493] (-) JobUnselected: {'identifier': 'custom_interfaces'}
+[0.000648] (-) JobUnselected: {'identifier': 'mars_rover_systems'}
+[0.000876] (-) JobUnselected: {'identifier': 'topics_quiz'}
+[0.000940] (basics_ros2_multithreading) JobQueued: {'identifier': 'basics_ros2_multithreading', 'dependencies': OrderedDict()}
+[0.001204] (basics_ros2_multithreading) JobStarted: {'identifier': 'basics_ros2_multithreading'}
+[0.099766] (-) TimerEvent: {}
+[0.133011] (basics_ros2_multithreading) JobProgress: {'identifier': 'basics_ros2_multithreading', 'progress': 'cmake'}
+[0.133440] (basics_ros2_multithreading) Command: {'cmd': ['/usr/bin/cmake', '/home/user/ros2_ws/src/basics_ros2_multithreading', '-DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/basics_ros2_multithreading'], 'cwd': '/home/user/ros2_ws/build/basics_ros2_multithreading', 'env': OrderedDict([('ROS_VERSION', '2'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('GAZEBO_MASTER_URI', 'http://1_simulation:11345'), ('ROS_PYTHON_VERSION', '3'), ('HOSTNAME', '1_xterm'), ('PWD', '/home/user/ros2_ws/build/basics_ros2_multithreading'), ('PORT', '4000'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('ROS_IP', ''), ('HOME', '/home/user'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('LANG', 'en_US.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/tracetools:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/home/simulations/ros2_sims_ws/install/test_tracetools:/home/simulations/ros2_sims_ws/install/ros2_callback_visualiser:/home/simulations/ros2_sims_ws/install/rclpy:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins:/home/simulations/ros2_sims_ws/install/leo_description:/home/user/ros2_ws/install/mars_rover_systems:/home/user/ros2_ws/install/custom_interfaces:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description:/home/simulations/ros2_sims_ws/install/robot_description'), ('CMAKE_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/tracetools:/home/simulations/ros2_sims_ws/install/test_tracetools:/home/simulations/ros2_sims_ws/install/ros2_callback_visualiser:/home/simulations/ros2_sims_ws/install/rclpy:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins:/home/simulations/ros2_sims_ws/install/leo_description:/home/user/ros2_ws/install/mars_rover_systems:/home/user/ros2_ws/install/custom_interfaces:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo'), ('COLCON_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install:/home/user/ros2_ws/install'), ('GAZEBO_MASTER_PORT', '11345'), ('NVM_DIR', '/usr/local/share/shell/.nvm'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PYTHONPATH', '/home/simulations/ros2_sims_ws/install/tracetools_test/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_launch/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/ros2trace/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_trace/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/ros2trace_analysis/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_analysis/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_read/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/test_tracetools_launch/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/rclpy/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/leo_description/local/lib/python3.10/dist-packages:/home/user/ros2_ws/install/custom_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/simulations/public_sim_ws/src/all/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/all/kinematics_course_utils/kinematics'), ('COLCON', '1'), ('TERM', 'xterm-color'), ('ROBOT_DESCRIPTION_PATH', '/home/simulations/ros2_sims_ws/install/robot_description'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('SNAPCRAFT_BUILD_ENVIRONMENT', 'host'), ('GAZEBO_MASTER_HOSTNAME', '1_simulation'), ('DISPLAY', ':1'), ('SHLVL', '2'), ('NVM_CD_FLAGS', ''), ('ROS_MASTER_URI', 'http://1_simulation:11311'), ('ROS_HOSTNAME', '1_xterm'), ('LD_LIBRARY_PATH', '/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/tracetools/lib:/home/simulations/ros2_sims_ws/install/rclpy/lib:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins/lib:/home/simulations/ros2_sims_ws/install/leo_description/lib:/home/user/ros2_ws/install/custom_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('ROS_LOCALHOST_ONLY', '0'), ('SLOT_SHELL_START_ID', '0'), ('SLOT_PREFIX', 'eb2fdb45-3a76-49e1-92ae-2af25cbb5667'), ('LC_ALL', 'C'), ('SOURCE_ROS1_WS', ''), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-9/models:/usr/share/gazebo/models_robox'), ('SLOT_JENKINS_PORT', '25037'), ('SLOT_SYSTEMD', 'False'), ('PATH', '/opt/ros/humble/bin:/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/user/.cargo/bin:/home/user/.cargo/bin'), ('SELECTED_ROS_DISTRO', 'humble'), ('NVM_BIN', '/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin'), ('NODE_VERSION', 'v8.17.0'), ('DEBIAN_FRONTEND', 'noninteractive'), ('ROS_DISTRO', 'humble'), ('GAZEBO_VERBOSE', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('OLDPWD', '/home/user/ros2_ws/src/basics_ros2_multithreading/launch'), ('SOURCE_ROS2_WS', 'True'), ('SLOT_ROSBRIDGE_PORT', '20001'), ('_', '/usr/bin/env')]), 'shell': False}
+[0.235804] (-) TimerEvent: {}
+[0.336568] (-) TimerEvent: {}
+[0.436973] (-) TimerEvent: {}
+[0.537247] (-) TimerEvent: {}
+[0.637516] (-) TimerEvent: {}
+[0.737780] (-) TimerEvent: {}
+[0.838055] (-) TimerEvent: {}
+[0.938307] (-) TimerEvent: {}
+[1.038560] (-) TimerEvent: {}
+[1.138816] (-) TimerEvent: {}
+[1.239079] (-) TimerEvent: {}
+[1.339342] (-) TimerEvent: {}
+[1.439614] (-) TimerEvent: {}
+[1.539898] (-) TimerEvent: {}
+[1.640164] (-) TimerEvent: {}
+[1.740435] (-) TimerEvent: {}
+[1.840719] (-) TimerEvent: {}
+[1.941005] (-) TimerEvent: {}
+[2.041300] (-) TimerEvent: {}
+[2.141849] (-) TimerEvent: {}
+[2.242164] (-) TimerEvent: {}
+[2.342444] (-) TimerEvent: {}
+[2.442716] (-) TimerEvent: {}
+[2.542993] (-) TimerEvent: {}
+[2.643269] (-) TimerEvent: {}
+[2.743540] (-) TimerEvent: {}
+[2.843811] (-) TimerEvent: {}
+[2.944590] (-) TimerEvent: {}
+[3.044860] (-) TimerEvent: {}
+[3.145145] (-) TimerEvent: {}
+[3.245429] (-) TimerEvent: {}
+[3.345712] (-) TimerEvent: {}
+[3.446011] (-) TimerEvent: {}
+[3.546287] (-) TimerEvent: {}
+[3.646934] (-) TimerEvent: {}
+[3.747214] (-) TimerEvent: {}
+[3.847487] (-) TimerEvent: {}
+[3.947759] (-) TimerEvent: {}
+[4.048033] (-) TimerEvent: {}
+[4.148307] (-) TimerEvent: {}
+[4.248580] (-) TimerEvent: {}
+[4.348855] (-) TimerEvent: {}
+[4.449127] (-) TimerEvent: {}
+[4.549395] (-) TimerEvent: {}
+[4.649675] (-) TimerEvent: {}
+[4.749991] (-) TimerEvent: {}
+[4.850278] (-) TimerEvent: {}
+[4.950552] (-) TimerEvent: {}
+[5.050823] (-) TimerEvent: {}
+[5.151091] (-) TimerEvent: {}
+[5.251365] (-) TimerEvent: {}
+[5.352048] (-) TimerEvent: {}
+[5.452321] (-) TimerEvent: {}
+[5.552608] (-) TimerEvent: {}
+[5.652894] (-) TimerEvent: {}
+[5.753181] (-) TimerEvent: {}
+[5.853474] (-) TimerEvent: {}
+[5.953779] (-) TimerEvent: {}
+[6.054087] (-) TimerEvent: {}
+[6.154381] (-) TimerEvent: {}
+[6.254670] (-) TimerEvent: {}
+[6.354954] (-) TimerEvent: {}
+[6.455224] (-) TimerEvent: {}
+[6.555492] (-) TimerEvent: {}
+[6.655775] (-) TimerEvent: {}
+[6.756051] (-) TimerEvent: {}
+[6.856328] (-) TimerEvent: {}
+[6.956627] (-) TimerEvent: {}
+[7.056917] (-) TimerEvent: {}
+[7.157206] (-) TimerEvent: {}
+[7.257492] (-) TimerEvent: {}
+[7.357774] (-) TimerEvent: {}
+[7.458071] (-) TimerEvent: {}
+[7.558353] (-) TimerEvent: {}
+[7.658637] (-) TimerEvent: {}
+[7.758910] (-) TimerEvent: {}
+[7.859183] (-) TimerEvent: {}
+[7.959454] (-) TimerEvent: {}
+[8.059731] (-) TimerEvent: {}
+[8.160018] (-) TimerEvent: {}
+[8.260303] (-) TimerEvent: {}
+[8.360580] (-) TimerEvent: {}
+[8.460855] (-) TimerEvent: {}
+[8.561127] (-) TimerEvent: {}
+[8.661406] (-) TimerEvent: {}
+[8.761684] (-) TimerEvent: {}
+[8.861972] (-) TimerEvent: {}
+[8.962246] (-) TimerEvent: {}
+[9.062520] (-) TimerEvent: {}
+[9.138788] (basics_ros2_multithreading) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[9.162614] (-) TimerEvent: {}
+[9.262872] (-) TimerEvent: {}
+[9.363147] (-) TimerEvent: {}
+[9.463425] (-) TimerEvent: {}
+[9.563722] (-) TimerEvent: {}
+[9.664039] (-) TimerEvent: {}
+[9.764306] (-) TimerEvent: {}
+[9.864577] (-) TimerEvent: {}
+[9.964861] (-) TimerEvent: {}
+[10.065139] (-) TimerEvent: {}
+[10.165413] (-) TimerEvent: {}
+[10.265691] (-) TimerEvent: {}
+[10.365993] (-) TimerEvent: {}
+[10.466268] (-) TimerEvent: {}
+[10.566539] (-) TimerEvent: {}
+[10.666813] (-) TimerEvent: {}
+[10.767086] (-) TimerEvent: {}
+[10.867369] (-) TimerEvent: {}
+[10.967689] (-) TimerEvent: {}
+[11.067958] (-) TimerEvent: {}
+[11.168226] (-) TimerEvent: {}
+[11.268509] (-) TimerEvent: {}
+[11.368811] (-) TimerEvent: {}
+[11.469422] (-) TimerEvent: {}
+[11.569721] (-) TimerEvent: {}
+[11.670044] (-) TimerEvent: {}
+[11.770335] (-) TimerEvent: {}
+[11.870605] (-) TimerEvent: {}
+[11.970909] (-) TimerEvent: {}
+[12.071196] (-) TimerEvent: {}
+[12.144583] (basics_ros2_multithreading) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[12.171298] (-) TimerEvent: {}
+[12.271940] (-) TimerEvent: {}
+[12.338577] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[12.372041] (-) TimerEvent: {}
+[12.472307] (-) TimerEvent: {}
+[12.539265] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[12.546491] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[12.547215] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[12.572401] (-) TimerEvent: {}
+[12.619425] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[12.624512] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[12.672497] (-) TimerEvent: {}
+[12.772751] (-) TimerEvent: {}
+[12.873026] (-) TimerEvent: {}
+[12.879563] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[12.887993] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[12.888302] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[12.888840] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[12.904754] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[12.973113] (-) TimerEvent: {}
+[13.073361] (-) TimerEvent: {}
+[13.173618] (-) TimerEvent: {}
+[13.273879] (-) TimerEvent: {}
+[13.374137] (-) TimerEvent: {}
+[13.474405] (-) TimerEvent: {}
+[13.480481] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[13.574510] (-) TimerEvent: {}
+[13.674780] (-) TimerEvent: {}
+[13.693764] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Found rclcpp: 16.0.8 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[13.774874] (-) TimerEvent: {}
+[13.875128] (-) TimerEvent: {}
+[13.975383] (-) TimerEvent: {}
+[14.038962] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[14.058648] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[14.075465] (-) TimerEvent: {}
+[14.086878] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[14.175563] (-) TimerEvent: {}
+[14.176037] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[14.225984] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[14.275651] (-) TimerEvent: {}
+[14.375897] (-) TimerEvent: {}
+[14.386634] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[14.398659] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[14.476003] (-) TimerEvent: {}
+[14.576274] (-) TimerEvent: {}
+[14.676540] (-) TimerEvent: {}
+[14.776899] (-) TimerEvent: {}
+[14.877154] (-) TimerEvent: {}
+[14.977411] (-) TimerEvent: {}
+[15.077673] (-) TimerEvent: {}
+[15.177950] (-) TimerEvent: {}
+[15.278211] (-) TimerEvent: {}
+[15.378470] (-) TimerEvent: {}
+[15.478728] (-) TimerEvent: {}
+[15.579409] (-) TimerEvent: {}
+[15.679687] (-) TimerEvent: {}
+[15.700910] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[15.750123] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[15.779780] (-) TimerEvent: {}
+[15.828126] (basics_ros2_multithreading) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[15.879876] (-) TimerEvent: {}
+[15.919302] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[15.979973] (-) TimerEvent: {}
+[16.080227] (-) TimerEvent: {}
+[16.180496] (-) TimerEvent: {}
+[16.280770] (-) TimerEvent: {}
+[16.381031] (-) TimerEvent: {}
+[16.448174] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[16.448558] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[16.481135] (-) TimerEvent: {}
+[16.519388] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[16.520408] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[16.581234] (-) TimerEvent: {}
+[16.681504] (-) TimerEvent: {}
+[16.756351] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.10 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[16.781585] (-) TimerEvent: {}
+[16.881838] (-) TimerEvent: {}
+[16.979124] (basics_ros2_multithreading) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[16.979394] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[16.979529] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[16.980580] (basics_ros2_multithreading) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[16.981907] (basics_ros2_multithreading) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[16.982009] (-) TimerEvent: {}
+[16.983167] (basics_ros2_multithreading) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[16.984937] (basics_ros2_multithreading) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[16.985023] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[16.986236] (basics_ros2_multithreading) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[16.989435] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Configuring done\n'}
+[16.999875] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Generating done\n'}
+[17.001798] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Build files have been written to: /home/user/ros2_ws/build/basics_ros2_multithreading\n'}
+[17.012719] (basics_ros2_multithreading) CommandEnded: {'returncode': 0}
+[17.013332] (basics_ros2_multithreading) JobProgress: {'identifier': 'basics_ros2_multithreading', 'progress': 'build'}
+[17.014714] (basics_ros2_multithreading) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/user/ros2_ws/build/basics_ros2_multithreading', '--', '-j8', '-l8'], 'cwd': '/home/user/ros2_ws/build/basics_ros2_multithreading', 'env': OrderedDict([('ROS_VERSION', '2'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('GAZEBO_MASTER_URI', 'http://1_simulation:11345'), ('ROS_PYTHON_VERSION', '3'), ('HOSTNAME', '1_xterm'), ('PWD', '/home/user/ros2_ws/build/basics_ros2_multithreading'), ('PORT', '4000'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('ROS_IP', ''), ('HOME', '/home/user'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('LANG', 'en_US.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/tracetools:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/home/simulations/ros2_sims_ws/install/test_tracetools:/home/simulations/ros2_sims_ws/install/ros2_callback_visualiser:/home/simulations/ros2_sims_ws/install/rclpy:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins:/home/simulations/ros2_sims_ws/install/leo_description:/home/user/ros2_ws/install/mars_rover_systems:/home/user/ros2_ws/install/custom_interfaces:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description:/home/simulations/ros2_sims_ws/install/robot_description'), ('CMAKE_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/tracetools:/home/simulations/ros2_sims_ws/install/test_tracetools:/home/simulations/ros2_sims_ws/install/ros2_callback_visualiser:/home/simulations/ros2_sims_ws/install/rclpy:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins:/home/simulations/ros2_sims_ws/install/leo_description:/home/user/ros2_ws/install/mars_rover_systems:/home/user/ros2_ws/install/custom_interfaces:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo'), ('COLCON_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install:/home/user/ros2_ws/install'), ('GAZEBO_MASTER_PORT', '11345'), ('NVM_DIR', '/usr/local/share/shell/.nvm'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PYTHONPATH', '/home/simulations/ros2_sims_ws/install/tracetools_test/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_launch/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/ros2trace/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_trace/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/ros2trace_analysis/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_analysis/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_read/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/test_tracetools_launch/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/rclpy/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/leo_description/local/lib/python3.10/dist-packages:/home/user/ros2_ws/install/custom_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/simulations/public_sim_ws/src/all/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/all/kinematics_course_utils/kinematics'), ('COLCON', '1'), ('TERM', 'xterm-color'), ('ROBOT_DESCRIPTION_PATH', '/home/simulations/ros2_sims_ws/install/robot_description'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('SNAPCRAFT_BUILD_ENVIRONMENT', 'host'), ('GAZEBO_MASTER_HOSTNAME', '1_simulation'), ('DISPLAY', ':1'), ('SHLVL', '2'), ('NVM_CD_FLAGS', ''), ('ROS_MASTER_URI', 'http://1_simulation:11311'), ('ROS_HOSTNAME', '1_xterm'), ('LD_LIBRARY_PATH', '/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/tracetools/lib:/home/simulations/ros2_sims_ws/install/rclpy/lib:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins/lib:/home/simulations/ros2_sims_ws/install/leo_description/lib:/home/user/ros2_ws/install/custom_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('ROS_LOCALHOST_ONLY', '0'), ('SLOT_SHELL_START_ID', '0'), ('SLOT_PREFIX', 'eb2fdb45-3a76-49e1-92ae-2af25cbb5667'), ('LC_ALL', 'C'), ('SOURCE_ROS1_WS', ''), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-9/models:/usr/share/gazebo/models_robox'), ('SLOT_JENKINS_PORT', '25037'), ('SLOT_SYSTEMD', 'False'), ('PATH', '/opt/ros/humble/bin:/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/user/.cargo/bin:/home/user/.cargo/bin'), ('SELECTED_ROS_DISTRO', 'humble'), ('NVM_BIN', '/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin'), ('NODE_VERSION', 'v8.17.0'), ('DEBIAN_FRONTEND', 'noninteractive'), ('ROS_DISTRO', 'humble'), ('GAZEBO_VERBOSE', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('OLDPWD', '/home/user/ros2_ws/src/basics_ros2_multithreading/launch'), ('SOURCE_ROS2_WS', 'True'), ('SLOT_ROSBRIDGE_PORT', '20001'), ('_', '/usr/bin/env')]), 'shell': False}
+[17.065320] (basics_ros2_multithreading) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/function.dir/src/function.cpp.o\x1b[0m\n'}
+[17.082126] (-) TimerEvent: {}
+[17.182442] (-) TimerEvent: {}
+[17.282730] (-) TimerEvent: {}
+[17.383018] (-) TimerEvent: {}
+[17.483293] (-) TimerEvent: {}
+[17.583576] (-) TimerEvent: {}
+[17.683848] (-) TimerEvent: {}
+[17.784442] (-) TimerEvent: {}
+[17.884725] (-) TimerEvent: {}
+[17.985038] (-) TimerEvent: {}
+[18.085322] (-) TimerEvent: {}
+[18.185607] (-) TimerEvent: {}
+[18.285880] (-) TimerEvent: {}
+[18.386153] (-) TimerEvent: {}
+[18.486424] (-) TimerEvent: {}
+[18.586704] (-) TimerEvent: {}
+[18.686979] (-) TimerEvent: {}
+[18.787263] (-) TimerEvent: {}
+[18.887544] (-) TimerEvent: {}
+[18.987817] (-) TimerEvent: {}
+[19.088101] (-) TimerEvent: {}
+[19.188442] (-) TimerEvent: {}
+[19.288769] (-) TimerEvent: {}
+[19.389050] (-) TimerEvent: {}
+[19.489330] (-) TimerEvent: {}
+[19.589603] (-) TimerEvent: {}
+[19.689875] (-) TimerEvent: {}
+[19.790150] (-) TimerEvent: {}
+[19.890427] (-) TimerEvent: {}
+[19.990702] (-) TimerEvent: {}
+[20.090974] (-) TimerEvent: {}
+[20.191257] (-) TimerEvent: {}
+[20.292139] (-) TimerEvent: {}
+[20.392419] (-) TimerEvent: {}
+[20.492691] (-) TimerEvent: {}
+[20.592969] (-) TimerEvent: {}
+[20.693305] (-) TimerEvent: {}
+[20.793589] (-) TimerEvent: {}
+[20.893874] (-) TimerEvent: {}
+[20.994145] (-) TimerEvent: {}
+[21.094455] (-) TimerEvent: {}
+[21.194780] (-) TimerEvent: {}
+[21.295113] (-) TimerEvent: {}
+[21.395495] (-) TimerEvent: {}
+[21.495880] (-) TimerEvent: {}
+[21.596199] (-) TimerEvent: {}
+[21.696578] (-) TimerEvent: {}
+[21.796958] (-) TimerEvent: {}
+[21.897324] (-) TimerEvent: {}
+[21.997643] (-) TimerEvent: {}
+[22.098041] (-) TimerEvent: {}
+[22.198430] (-) TimerEvent: {}
+[22.298812] (-) TimerEvent: {}
+[22.399166] (-) TimerEvent: {}
+[22.499545] (-) TimerEvent: {}
+[22.599943] (-) TimerEvent: {}
+[22.700321] (-) TimerEvent: {}
+[22.800698] (-) TimerEvent: {}
+[22.901078] (-) TimerEvent: {}
+[23.001449] (-) TimerEvent: {}
+[23.101797] (-) TimerEvent: {}
+[23.202174] (-) TimerEvent: {}
+[23.302480] (-) TimerEvent: {}
+[23.402780] (-) TimerEvent: {}
+[23.503067] (-) TimerEvent: {}
+[23.603362] (-) TimerEvent: {}
+[23.703657] (-) TimerEvent: {}
+[23.803962] (-) TimerEvent: {}
+[23.904422] (-) TimerEvent: {}
+[23.992255] (basics_ros2_multithreading) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable function\x1b[0m\n'}
+[24.004530] (-) TimerEvent: {}
+[24.104832] (-) TimerEvent: {}
+[24.205108] (-) TimerEvent: {}
+[24.305381] (-) TimerEvent: {}
+[24.374685] (basics_ros2_multithreading) StdoutLine: {'line': b'[100%] Built target function\n'}
+[24.384589] (basics_ros2_multithreading) CommandEnded: {'returncode': 0}
+[24.405551] (-) TimerEvent: {}
+[24.417009] (basics_ros2_multithreading) JobProgress: {'identifier': 'basics_ros2_multithreading', 'progress': 'install'}
+[24.424663] (basics_ros2_multithreading) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/user/ros2_ws/build/basics_ros2_multithreading'], 'cwd': '/home/user/ros2_ws/build/basics_ros2_multithreading', 'env': OrderedDict([('ROS_VERSION', '2'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('GAZEBO_MASTER_URI', 'http://1_simulation:11345'), ('ROS_PYTHON_VERSION', '3'), ('HOSTNAME', '1_xterm'), ('PWD', '/home/user/ros2_ws/build/basics_ros2_multithreading'), ('PORT', '4000'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('ROS_IP', ''), ('HOME', '/home/user'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('LANG', 'en_US.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/tracetools:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/home/simulations/ros2_sims_ws/install/test_tracetools:/home/simulations/ros2_sims_ws/install/ros2_callback_visualiser:/home/simulations/ros2_sims_ws/install/rclpy:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins:/home/simulations/ros2_sims_ws/install/leo_description:/home/user/ros2_ws/install/mars_rover_systems:/home/user/ros2_ws/install/custom_interfaces:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description:/home/simulations/ros2_sims_ws/install/robot_description'), ('CMAKE_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/tracetools:/home/simulations/ros2_sims_ws/install/test_tracetools:/home/simulations/ros2_sims_ws/install/ros2_callback_visualiser:/home/simulations/ros2_sims_ws/install/rclpy:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins:/home/simulations/ros2_sims_ws/install/leo_description:/home/user/ros2_ws/install/mars_rover_systems:/home/user/ros2_ws/install/custom_interfaces:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo'), ('COLCON_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install:/home/user/ros2_ws/install'), ('GAZEBO_MASTER_PORT', '11345'), ('NVM_DIR', '/usr/local/share/shell/.nvm'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PYTHONPATH', '/home/simulations/ros2_sims_ws/install/tracetools_test/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_launch/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/ros2trace/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_trace/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/ros2trace_analysis/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_analysis/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_read/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/test_tracetools_launch/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/rclpy/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/leo_description/local/lib/python3.10/dist-packages:/home/user/ros2_ws/install/custom_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/simulations/public_sim_ws/src/all/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/all/kinematics_course_utils/kinematics'), ('COLCON', '1'), ('TERM', 'xterm-color'), ('ROBOT_DESCRIPTION_PATH', '/home/simulations/ros2_sims_ws/install/robot_description'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('SNAPCRAFT_BUILD_ENVIRONMENT', 'host'), ('GAZEBO_MASTER_HOSTNAME', '1_simulation'), ('DISPLAY', ':1'), ('SHLVL', '2'), ('NVM_CD_FLAGS', ''), ('ROS_MASTER_URI', 'http://1_simulation:11311'), ('ROS_HOSTNAME', '1_xterm'), ('LD_LIBRARY_PATH', '/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/tracetools/lib:/home/simulations/ros2_sims_ws/install/rclpy/lib:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins/lib:/home/simulations/ros2_sims_ws/install/leo_description/lib:/home/user/ros2_ws/install/custom_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('ROS_LOCALHOST_ONLY', '0'), ('SLOT_SHELL_START_ID', '0'), ('SLOT_PREFIX', 'eb2fdb45-3a76-49e1-92ae-2af25cbb5667'), ('LC_ALL', 'C'), ('SOURCE_ROS1_WS', ''), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-9/models:/usr/share/gazebo/models_robox'), ('SLOT_JENKINS_PORT', '25037'), ('SLOT_SYSTEMD', 'False'), ('PATH', '/opt/ros/humble/bin:/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/user/.cargo/bin:/home/user/.cargo/bin'), ('SELECTED_ROS_DISTRO', 'humble'), ('NVM_BIN', '/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin'), ('NODE_VERSION', 'v8.17.0'), ('DEBIAN_FRONTEND', 'noninteractive'), ('ROS_DISTRO', 'humble'), ('GAZEBO_VERBOSE', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('OLDPWD', '/home/user/ros2_ws/src/basics_ros2_multithreading/launch'), ('SOURCE_ROS2_WS', 'True'), ('SLOT_ROSBRIDGE_PORT', '20001'), ('_', '/usr/bin/env')]), 'shell': False}
+[24.432198] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[24.432357] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/lib/basics_ros2_multithreading/function\n'}
+[24.432755] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Set runtime path of "/home/user/ros2_ws/install/basics_ros2_multithreading/lib/basics_ros2_multithreading/function" to ""\n'}
+[24.432868] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/launch\n'}
+[24.432967] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/launch/callback_function.launch.py\n'}
+[24.433074] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/launch/plant_detector.launch.py\n'}
+[24.433212] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/ament_index/resource_index/package_run_dependencies/basics_ros2_multithreading\n'}
+[24.433389] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/ament_index/resource_index/parent_prefix_path/basics_ros2_multithreading\n'}
+[24.433565] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/environment/ament_prefix_path.sh\n'}
+[24.433705] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/environment/ament_prefix_path.dsv\n'}
+[24.433864] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/environment/path.sh\n'}
+[24.434004] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/environment/path.dsv\n'}
+[24.434143] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/local_setup.bash\n'}
+[24.434276] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/local_setup.sh\n'}
+[24.434418] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/local_setup.zsh\n'}
+[24.434552] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/local_setup.dsv\n'}
+[24.434683] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/package.dsv\n'}
+[24.434853] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/ament_index/resource_index/packages/basics_ros2_multithreading\n'}
+[24.435039] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/cmake/basics_ros2_multithreadingConfig.cmake\n'}
+[24.435156] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/cmake/basics_ros2_multithreadingConfig-version.cmake\n'}
+[24.435290] (basics_ros2_multithreading) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/package.xml\n'}
+[24.436552] (basics_ros2_multithreading) CommandEnded: {'returncode': 0}
+[24.499561] (basics_ros2_multithreading) JobEnded: {'identifier': 'basics_ros2_multithreading', 'rc': 0}
+[24.500403] (-) EventReactorShutdown: {}

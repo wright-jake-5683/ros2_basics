@@ -1,0 +1,594 @@
+[0.000000] (-) TimerEvent: {}
+[0.000422] (mars_rover_systems) JobQueued: {'identifier': 'mars_rover_systems', 'dependencies': OrderedDict()}
+[0.000565] (mars_rover_systems) JobStarted: {'identifier': 'mars_rover_systems'}
+[0.012702] (mars_rover_systems) JobProgress: {'identifier': 'mars_rover_systems', 'progress': 'cmake'}
+[0.013277] (mars_rover_systems) JobProgress: {'identifier': 'mars_rover_systems', 'progress': 'build'}
+[0.014168] (mars_rover_systems) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/user/ros2_ws/build/mars_rover_systems', '--', '-j8', '-l8'], 'cwd': '/home/user/ros2_ws/build/mars_rover_systems', 'env': OrderedDict([('ROS_VERSION', '2'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('GAZEBO_MASTER_URI', 'http://1_simulation:11345'), ('ROS_PYTHON_VERSION', '3'), ('HOSTNAME', '1_xterm'), ('PWD', '/home/user/ros2_ws/build/mars_rover_systems'), ('PORT', '4000'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('ROS_IP', ''), ('HOME', '/home/user'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('LANG', 'en_US.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/tracetools:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/home/simulations/ros2_sims_ws/install/test_tracetools:/home/simulations/ros2_sims_ws/install/ros2_callback_visualiser:/home/simulations/ros2_sims_ws/install/rclpy:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins:/home/simulations/ros2_sims_ws/install/leo_description:/home/user/ros2_ws/install/mars_rover_systems:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description:/home/simulations/ros2_sims_ws/install/robot_description'), ('CMAKE_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/tracetools:/home/simulations/ros2_sims_ws/install/test_tracetools:/home/simulations/ros2_sims_ws/install/ros2_callback_visualiser:/home/simulations/ros2_sims_ws/install/rclpy:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins:/home/simulations/ros2_sims_ws/install/leo_description:/home/user/ros2_ws/install/mars_rover_systems:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo'), ('COLCON_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install:/home/user/ros2_ws/install'), ('GAZEBO_MASTER_PORT', '11345'), ('NVM_DIR', '/usr/local/share/shell/.nvm'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PYTHONPATH', '/home/simulations/ros2_sims_ws/install/tracetools_test/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_launch/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/ros2trace/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_trace/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/ros2trace_analysis/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_analysis/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_read/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/test_tracetools_launch/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/rclpy/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/leo_description/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/simulations/public_sim_ws/src/all/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/all/kinematics_course_utils/kinematics'), ('COLCON', '1'), ('TERM', 'xterm-color'), ('ROBOT_DESCRIPTION_PATH', '/home/simulations/ros2_sims_ws/install/robot_description'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('SNAPCRAFT_BUILD_ENVIRONMENT', 'host'), ('GAZEBO_MASTER_HOSTNAME', '1_simulation'), ('DISPLAY', ':1'), ('SHLVL', '2'), ('NVM_CD_FLAGS', ''), ('ROS_MASTER_URI', 'http://1_simulation:11311'), ('ROS_HOSTNAME', '1_xterm'), ('LD_LIBRARY_PATH', '/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/tracetools/lib:/home/simulations/ros2_sims_ws/install/rclpy/lib:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins/lib:/home/simulations/ros2_sims_ws/install/leo_description/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('ROS_LOCALHOST_ONLY', '0'), ('SLOT_SHELL_START_ID', '0'), ('SLOT_PREFIX', 'c94acfa3-ad85-4a8e-90a2-377ef2f41956'), ('LC_ALL', 'C'), ('SOURCE_ROS1_WS', ''), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-9/models:/usr/share/gazebo/models_robox'), ('SLOT_JENKINS_PORT', '25073'), ('SLOT_SYSTEMD', 'False'), ('PATH', '/opt/ros/humble/bin:/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/user/.cargo/bin:/home/user/.cargo/bin'), ('SELECTED_ROS_DISTRO', 'humble'), ('NVM_BIN', '/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin'), ('NODE_VERSION', 'v8.17.0'), ('DEBIAN_FRONTEND', 'noninteractive'), ('ROS_DISTRO', 'humble'), ('GAZEBO_VERBOSE', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('OLDPWD', '/home/user'), ('SOURCE_ROS2_WS', 'True'), ('SLOT_ROSBRIDGE_PORT', '20001'), ('_', '/usr/bin/env')]), 'shell': False}
+[0.041148] (mars_rover_systems) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099556] (-) TimerEvent: {}
+[0.178156] (mars_rover_systems) StdoutLine: {'line': b'-- Found rclcpp: 16.0.8 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.199654] (-) TimerEvent: {}
+[0.213705] (mars_rover_systems) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.216051] (mars_rover_systems) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.222035] (mars_rover_systems) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.234056] (mars_rover_systems) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.250951] (mars_rover_systems) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.299768] (-) TimerEvent: {}
+[0.313758] (mars_rover_systems) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.315590] (mars_rover_systems) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.399878] (-) TimerEvent: {}
+[0.500166] (-) TimerEvent: {}
+[0.502286] (mars_rover_systems) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.600273] (-) TimerEvent: {}
+[0.669539] (mars_rover_systems) StdoutLine: {'line': b'-- Found sensor_msgs: 4.2.3 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.700365] (-) TimerEvent: {}
+[0.800631] (-) TimerEvent: {}
+[0.801675] (mars_rover_systems) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[0.831311] (mars_rover_systems) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.10 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.900734] (-) TimerEvent: {}
+[0.906969] (mars_rover_systems) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[0.907368] (mars_rover_systems) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/user/ros2_ws/src/mars_rover_systems/include\n'}
+[0.907447] (mars_rover_systems) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[0.907803] (mars_rover_systems) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[0.908296] (mars_rover_systems) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.909208] (mars_rover_systems) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[0.910195] (mars_rover_systems) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[0.910310] (mars_rover_systems) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[0.910573] (mars_rover_systems) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.911324] (mars_rover_systems) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.943436] (mars_rover_systems) StdoutLine: {'line': b'-- Generating done\n'}
+[0.946106] (mars_rover_systems) StdoutLine: {'line': b'-- Build files have been written to: /home/user/ros2_ws/build/mars_rover_systems\n'}
+[0.976479] (mars_rover_systems) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target subscriber_obstacle_detector_executable\x1b[0m\n'}
+[0.976755] (mars_rover_systems) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target publish_mars_rover_move_executable\x1b[0m\n'}
+[0.977243] (mars_rover_systems) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target heartbeat_executable_node\x1b[0m\n'}
+[0.977967] (mars_rover_systems) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target heartbeat_executable\x1b[0m\n'}
+[0.979422] (mars_rover_systems) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target publish_mars_rover_signal_handlers_executable\x1b[0m\n'}
+[0.988821] (mars_rover_systems) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding CXX object CMakeFiles/plant_detector_lib.dir/src/plant_detector.cpp.o\x1b[0m\n'}
+[1.000835] (-) TimerEvent: {}
+[1.001743] (mars_rover_systems) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding CXX object CMakeFiles/subscriber_obstacle_detector_executable.dir/src/subscriber_obstacle_detector.cpp.o\x1b[0m\n'}
+[1.003964] (mars_rover_systems) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/publish_mars_rover_move_executable.dir/src/publish_mars_rover_move.cpp.o\x1b[0m\n'}
+[1.005167] (mars_rover_systems) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/heartbeat_executable.dir/src/heartbeat.cpp.o\x1b[0m\n'}
+[1.005437] (mars_rover_systems) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/heartbeat_executable_node.dir/src/heartbeat_node.cpp.o\x1b[0m\n'}
+[1.006418] (mars_rover_systems) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/publish_mars_rover_signal_handlers_executable.dir/src/publish_mars_rover_signal_handlers.cpp.o\x1b[0m\n'}
+[1.100958] (-) TimerEvent: {}
+[1.201410] (-) TimerEvent: {}
+[1.301769] (-) TimerEvent: {}
+[1.402135] (-) TimerEvent: {}
+[1.502510] (-) TimerEvent: {}
+[1.602905] (-) TimerEvent: {}
+[1.703282] (-) TimerEvent: {}
+[1.803907] (-) TimerEvent: {}
+[1.904293] (-) TimerEvent: {}
+[2.004669] (-) TimerEvent: {}
+[2.105043] (-) TimerEvent: {}
+[2.205425] (-) TimerEvent: {}
+[2.305820] (-) TimerEvent: {}
+[2.406236] (-) TimerEvent: {}
+[2.506622] (-) TimerEvent: {}
+[2.607001] (-) TimerEvent: {}
+[2.707379] (-) TimerEvent: {}
+[2.807771] (-) TimerEvent: {}
+[2.908162] (-) TimerEvent: {}
+[3.008522] (-) TimerEvent: {}
+[3.108843] (-) TimerEvent: {}
+[3.209234] (-) TimerEvent: {}
+[3.309595] (-) TimerEvent: {}
+[3.410487] (-) TimerEvent: {}
+[3.511229] (-) TimerEvent: {}
+[3.614468] (-) TimerEvent: {}
+[3.716957] (-) TimerEvent: {}
+[3.817344] (-) TimerEvent: {}
+[3.917729] (-) TimerEvent: {}
+[4.018123] (-) TimerEvent: {}
+[4.075079] (mars_rover_systems) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/mars_rover_systems/src/publish_mars_rover_signal_handlers.cpp:\x1b[m\x1b[K In function '\x1b[01m\x1b[Kvoid signal_handler(int)\x1b[m\x1b[K':\n"}
+[4.075406] (mars_rover_systems) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/mars_rover_systems/src/publish_mars_rover_signal_handlers.cpp:40:25:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter '\x1b[01m\x1b[Ksignum\x1b[m\x1b[K' [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n"}
+[4.075577] (mars_rover_systems) StderrLine: {'line': b'   40 | void signal_handler(\x1b[01;35m\x1b[Kint signum\x1b[m\x1b[K)\n'}
+[4.075702] (mars_rover_systems) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K~~~~^~~~~~\x1b[m\x1b[K\n'}
+[4.119188] (-) TimerEvent: {}
+[4.210061] (mars_rover_systems) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX executable heartbeat_executable\x1b[0m\n'}
+[4.219343] (-) TimerEvent: {}
+[4.320037] (-) TimerEvent: {}
+[4.326169] (mars_rover_systems) StdoutLine: {'line': b'[ 50%] Built target heartbeat_executable\n'}
+[4.420160] (-) TimerEvent: {}
+[4.513022] (mars_rover_systems) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking CXX executable heartbeat_executable_node\x1b[0m\n'}
+[4.520277] (-) TimerEvent: {}
+[4.620620] (-) TimerEvent: {}
+[4.678516] (mars_rover_systems) StdoutLine: {'line': b'[ 57%] Built target heartbeat_executable_node\n'}
+[4.720756] (-) TimerEvent: {}
+[4.821146] (-) TimerEvent: {}
+[4.921534] (-) TimerEvent: {}
+[4.952334] (mars_rover_systems) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/user/ros2_ws/src/mars_rover_systems/src/plant_detector.cpp:1\x1b[m\x1b[K:\n'}
+[4.952605] (mars_rover_systems) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/mars_rover_systems/include/mars_rover_systems/plant_detector.hpp:\x1b[m\x1b[K In constructor '\x1b[01m\x1b[KPlantDetector::PlantDetector(const string&)\x1b[m\x1b[K':\n"}
+[4.952786] (mars_rover_systems) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/mars_rover_systems/include/mars_rover_systems/plant_detector.hpp:67:14:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K'\x1b[01m\x1b[KPlantDetector::device_\x1b[m\x1b[K' will be initialized after [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n"}
+[4.952931] (mars_rover_systems) StderrLine: {'line': b'   67 |   DeviceType \x1b[01;35m\x1b[Kdevice_\x1b[m\x1b[K;\n'}
+[4.953049] (mars_rover_systems) StderrLine: {'line': b'      |              \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[4.953163] (mars_rover_systems) StderrLine: {'line': b"\x1b[01m\x1b[K/home/user/ros2_ws/src/mars_rover_systems/include/mars_rover_systems/plant_detector.hpp:63:8:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  '\x1b[01m\x1b[Kbool PlantDetector::model_loaded_\x1b[m\x1b[K' [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n"}
+[4.953284] (mars_rover_systems) StderrLine: {'line': b'   63 |   bool \x1b[01;35m\x1b[Kmodel_loaded_\x1b[m\x1b[K;\n'}
+[4.953395] (mars_rover_systems) StderrLine: {'line': b'      |        \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.953502] (mars_rover_systems) StderrLine: {'line': b'\x1b[01m\x1b[K/home/user/ros2_ws/src/mars_rover_systems/src/plant_detector.cpp:14:1:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  when initialized here [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.953627] (mars_rover_systems) StderrLine: {'line': b'   14 | \x1b[01;35m\x1b[KPlantDetector\x1b[m\x1b[K::PlantDetector(const std::string &model_path)\n'}
+[4.953746] (mars_rover_systems) StderrLine: {'line': b'      | \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.021666] (-) TimerEvent: {}
+[5.122040] (-) TimerEvent: {}
+[5.222425] (-) TimerEvent: {}
+[5.322802] (-) TimerEvent: {}
+[5.423178] (-) TimerEvent: {}
+[5.477101] (mars_rover_systems) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX static library libplant_detector_lib.a\x1b[0m\n'}
+[5.523309] (-) TimerEvent: {}
+[5.623670] (-) TimerEvent: {}
+[5.724063] (-) TimerEvent: {}
+[5.824444] (-) TimerEvent: {}
+[5.924820] (-) TimerEvent: {}
+[6.025198] (-) TimerEvent: {}
+[6.125553] (-) TimerEvent: {}
+[6.225842] (-) TimerEvent: {}
+[6.288131] (mars_rover_systems) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX executable publish_mars_rover_signal_handlers_executable\x1b[0m\n'}
+[6.325953] (-) TimerEvent: {}
+[6.390577] (mars_rover_systems) StdoutLine: {'line': b'[ 78%] \x1b[32m\x1b[1mLinking CXX executable publish_mars_rover_move_executable\x1b[0m\n'}
+[6.426070] (-) TimerEvent: {}
+[6.493563] (mars_rover_systems) StdoutLine: {'line': b'[ 78%] Built target publish_mars_rover_signal_handlers_executable\n'}
+[6.526178] (-) TimerEvent: {}
+[6.577889] (mars_rover_systems) StdoutLine: {'line': b'[ 78%] Built target publish_mars_rover_move_executable\n'}
+[6.626290] (-) TimerEvent: {}
+[6.726587] (-) TimerEvent: {}
+[6.826896] (-) TimerEvent: {}
+[6.927198] (-) TimerEvent: {}
+[7.027510] (-) TimerEvent: {}
+[7.127827] (-) TimerEvent: {}
+[7.228137] (-) TimerEvent: {}
+[7.328437] (-) TimerEvent: {}
+[7.428732] (-) TimerEvent: {}
+[7.529028] (-) TimerEvent: {}
+[7.629329] (-) TimerEvent: {}
+[7.729619] (-) TimerEvent: {}
+[7.829912] (-) TimerEvent: {}
+[7.930203] (-) TimerEvent: {}
+[8.030533] (-) TimerEvent: {}
+[8.130831] (-) TimerEvent: {}
+[8.231629] (-) TimerEvent: {}
+[8.331917] (-) TimerEvent: {}
+[8.432648] (-) TimerEvent: {}
+[8.532934] (-) TimerEvent: {}
+[8.633217] (-) TimerEvent: {}
+[8.734016] (-) TimerEvent: {}
+[8.834307] (-) TimerEvent: {}
+[8.934600] (-) TimerEvent: {}
+[9.034888] (-) TimerEvent: {}
+[9.135182] (-) TimerEvent: {}
+[9.235476] (-) TimerEvent: {}
+[9.335771] (-) TimerEvent: {}
+[9.436085] (-) TimerEvent: {}
+[9.536377] (-) TimerEvent: {}
+[9.636680] (-) TimerEvent: {}
+[9.736974] (-) TimerEvent: {}
+[9.837269] (-) TimerEvent: {}
+[9.937563] (-) TimerEvent: {}
+[10.037861] (-) TimerEvent: {}
+[10.138191] (-) TimerEvent: {}
+[10.238505] (-) TimerEvent: {}
+[10.338806] (-) TimerEvent: {}
+[10.439100] (-) TimerEvent: {}
+[10.539395] (-) TimerEvent: {}
+[10.639686] (-) TimerEvent: {}
+[10.739999] (-) TimerEvent: {}
+[10.840294] (-) TimerEvent: {}
+[10.940592] (-) TimerEvent: {}
+[10.972655] (mars_rover_systems) StdoutLine: {'line': b'[ 85%] \x1b[32m\x1b[1mLinking CXX executable subscriber_obstacle_detector_executable\x1b[0m\n'}
+[11.040701] (-) TimerEvent: {}
+[11.141007] (-) TimerEvent: {}
+[11.241303] (-) TimerEvent: {}
+[11.341615] (-) TimerEvent: {}
+[11.441920] (-) TimerEvent: {}
+[11.542214] (-) TimerEvent: {}
+[11.642511] (-) TimerEvent: {}
+[11.644832] (mars_rover_systems) StdoutLine: {'line': b'[ 85%] Built target subscriber_obstacle_detector_executable\n'}
+[11.742619] (-) TimerEvent: {}
+[11.842910] (-) TimerEvent: {}
+[11.943204] (-) TimerEvent: {}
+[12.043491] (-) TimerEvent: {}
+[12.143772] (-) TimerEvent: {}
+[12.244068] (-) TimerEvent: {}
+[12.344368] (-) TimerEvent: {}
+[12.444672] (-) TimerEvent: {}
+[12.544954] (-) TimerEvent: {}
+[12.645235] (-) TimerEvent: {}
+[12.745510] (-) TimerEvent: {}
+[12.845796] (-) TimerEvent: {}
+[12.946081] (-) TimerEvent: {}
+[13.046369] (-) TimerEvent: {}
+[13.146661] (-) TimerEvent: {}
+[13.246949] (-) TimerEvent: {}
+[13.347244] (-) TimerEvent: {}
+[13.447584] (-) TimerEvent: {}
+[13.547875] (-) TimerEvent: {}
+[13.648179] (-) TimerEvent: {}
+[13.748473] (-) TimerEvent: {}
+[13.848789] (-) TimerEvent: {}
+[13.949077] (-) TimerEvent: {}
+[14.049373] (-) TimerEvent: {}
+[14.149683] (-) TimerEvent: {}
+[14.249989] (-) TimerEvent: {}
+[14.350291] (-) TimerEvent: {}
+[14.450588] (-) TimerEvent: {}
+[14.551389] (-) TimerEvent: {}
+[14.651688] (-) TimerEvent: {}
+[14.751992] (-) TimerEvent: {}
+[14.852293] (-) TimerEvent: {}
+[14.952585] (-) TimerEvent: {}
+[15.052877] (-) TimerEvent: {}
+[15.153159] (-) TimerEvent: {}
+[15.253452] (-) TimerEvent: {}
+[15.353917] (-) TimerEvent: {}
+[15.454205] (-) TimerEvent: {}
+[15.554491] (-) TimerEvent: {}
+[15.654780] (-) TimerEvent: {}
+[15.755067] (-) TimerEvent: {}
+[15.855373] (-) TimerEvent: {}
+[15.955661] (-) TimerEvent: {}
+[16.055974] (-) TimerEvent: {}
+[16.156424] (-) TimerEvent: {}
+[16.256723] (-) TimerEvent: {}
+[16.357020] (-) TimerEvent: {}
+[16.457315] (-) TimerEvent: {}
+[16.557610] (-) TimerEvent: {}
+[16.657965] (-) TimerEvent: {}
+[16.758258] (-) TimerEvent: {}
+[16.858553] (-) TimerEvent: {}
+[16.958845] (-) TimerEvent: {}
+[17.059141] (-) TimerEvent: {}
+[17.159440] (-) TimerEvent: {}
+[17.259758] (-) TimerEvent: {}
+[17.360116] (-) TimerEvent: {}
+[17.460440] (-) TimerEvent: {}
+[17.560729] (-) TimerEvent: {}
+[17.661031] (-) TimerEvent: {}
+[17.761338] (-) TimerEvent: {}
+[17.861637] (-) TimerEvent: {}
+[17.961927] (-) TimerEvent: {}
+[18.062209] (-) TimerEvent: {}
+[18.162503] (-) TimerEvent: {}
+[18.262792] (-) TimerEvent: {}
+[18.363081] (-) TimerEvent: {}
+[18.463375] (-) TimerEvent: {}
+[18.563659] (-) TimerEvent: {}
+[18.663959] (-) TimerEvent: {}
+[18.764238] (-) TimerEvent: {}
+[18.864527] (-) TimerEvent: {}
+[18.964821] (-) TimerEvent: {}
+[19.065120] (-) TimerEvent: {}
+[19.165415] (-) TimerEvent: {}
+[19.265712] (-) TimerEvent: {}
+[19.366007] (-) TimerEvent: {}
+[19.466302] (-) TimerEvent: {}
+[19.566589] (-) TimerEvent: {}
+[19.666890] (-) TimerEvent: {}
+[19.767189] (-) TimerEvent: {}
+[19.867491] (-) TimerEvent: {}
+[19.967784] (-) TimerEvent: {}
+[20.068098] (-) TimerEvent: {}
+[20.168408] (-) TimerEvent: {}
+[20.268702] (-) TimerEvent: {}
+[20.369000] (-) TimerEvent: {}
+[20.469295] (-) TimerEvent: {}
+[20.569597] (-) TimerEvent: {}
+[20.669896] (-) TimerEvent: {}
+[20.770195] (-) TimerEvent: {}
+[20.859121] (mars_rover_systems) StdoutLine: {'line': b'[ 85%] Built target plant_detector_lib\n'}
+[20.870288] (-) TimerEvent: {}
+[20.879869] (mars_rover_systems) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding CXX object CMakeFiles/plant_detector_node_executable.dir/src/plant_detector_node.cpp.o\x1b[0m\n'}
+[20.970402] (-) TimerEvent: {}
+[21.070713] (-) TimerEvent: {}
+[21.171025] (-) TimerEvent: {}
+[21.271349] (-) TimerEvent: {}
+[21.371664] (-) TimerEvent: {}
+[21.471986] (-) TimerEvent: {}
+[21.572283] (-) TimerEvent: {}
+[21.672590] (-) TimerEvent: {}
+[21.772897] (-) TimerEvent: {}
+[21.873191] (-) TimerEvent: {}
+[21.973482] (-) TimerEvent: {}
+[22.073873] (-) TimerEvent: {}
+[22.174161] (-) TimerEvent: {}
+[22.274457] (-) TimerEvent: {}
+[22.374757] (-) TimerEvent: {}
+[22.475063] (-) TimerEvent: {}
+[22.575359] (-) TimerEvent: {}
+[22.675664] (-) TimerEvent: {}
+[22.775993] (-) TimerEvent: {}
+[22.876422] (-) TimerEvent: {}
+[22.976721] (-) TimerEvent: {}
+[23.077020] (-) TimerEvent: {}
+[23.177338] (-) TimerEvent: {}
+[23.277657] (-) TimerEvent: {}
+[23.377954] (-) TimerEvent: {}
+[23.478254] (-) TimerEvent: {}
+[23.578544] (-) TimerEvent: {}
+[23.678846] (-) TimerEvent: {}
+[23.779145] (-) TimerEvent: {}
+[23.879439] (-) TimerEvent: {}
+[23.979725] (-) TimerEvent: {}
+[24.080037] (-) TimerEvent: {}
+[24.180324] (-) TimerEvent: {}
+[24.280619] (-) TimerEvent: {}
+[24.380909] (-) TimerEvent: {}
+[24.481196] (-) TimerEvent: {}
+[24.581492] (-) TimerEvent: {}
+[24.681790] (-) TimerEvent: {}
+[24.782083] (-) TimerEvent: {}
+[24.882373] (-) TimerEvent: {}
+[24.982680] (-) TimerEvent: {}
+[25.082983] (-) TimerEvent: {}
+[25.183298] (-) TimerEvent: {}
+[25.283601] (-) TimerEvent: {}
+[25.383906] (-) TimerEvent: {}
+[25.484209] (-) TimerEvent: {}
+[25.584505] (-) TimerEvent: {}
+[25.684805] (-) TimerEvent: {}
+[25.785099] (-) TimerEvent: {}
+[25.885388] (-) TimerEvent: {}
+[25.985681] (-) TimerEvent: {}
+[26.086292] (-) TimerEvent: {}
+[26.186584] (-) TimerEvent: {}
+[26.286874] (-) TimerEvent: {}
+[26.387177] (-) TimerEvent: {}
+[26.487457] (-) TimerEvent: {}
+[26.587741] (-) TimerEvent: {}
+[26.688066] (-) TimerEvent: {}
+[26.788386] (-) TimerEvent: {}
+[26.888679] (-) TimerEvent: {}
+[26.988985] (-) TimerEvent: {}
+[27.089297] (-) TimerEvent: {}
+[27.189585] (-) TimerEvent: {}
+[27.289875] (-) TimerEvent: {}
+[27.390169] (-) TimerEvent: {}
+[27.490468] (-) TimerEvent: {}
+[27.590767] (-) TimerEvent: {}
+[27.691512] (-) TimerEvent: {}
+[27.791796] (-) TimerEvent: {}
+[27.892101] (-) TimerEvent: {}
+[27.992393] (-) TimerEvent: {}
+[28.092682] (-) TimerEvent: {}
+[28.192971] (-) TimerEvent: {}
+[28.293253] (-) TimerEvent: {}
+[28.393534] (-) TimerEvent: {}
+[28.493905] (-) TimerEvent: {}
+[28.594191] (-) TimerEvent: {}
+[28.694478] (-) TimerEvent: {}
+[28.794780] (-) TimerEvent: {}
+[28.895069] (-) TimerEvent: {}
+[28.995366] (-) TimerEvent: {}
+[29.095659] (-) TimerEvent: {}
+[29.195976] (-) TimerEvent: {}
+[29.296370] (-) TimerEvent: {}
+[29.396698] (-) TimerEvent: {}
+[29.496992] (-) TimerEvent: {}
+[29.597284] (-) TimerEvent: {}
+[29.697578] (-) TimerEvent: {}
+[29.797867] (-) TimerEvent: {}
+[29.898156] (-) TimerEvent: {}
+[29.998444] (-) TimerEvent: {}
+[30.098908] (-) TimerEvent: {}
+[30.199198] (-) TimerEvent: {}
+[30.299486] (-) TimerEvent: {}
+[30.399782] (-) TimerEvent: {}
+[30.500105] (-) TimerEvent: {}
+[30.600403] (-) TimerEvent: {}
+[30.700695] (-) TimerEvent: {}
+[30.800988] (-) TimerEvent: {}
+[30.849296] (mars_rover_systems) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable plant_detector_node_executable\x1b[0m\n'}
+[30.901395] (-) TimerEvent: {}
+[31.001701] (-) TimerEvent: {}
+[31.101995] (-) TimerEvent: {}
+[31.202296] (-) TimerEvent: {}
+[31.302595] (-) TimerEvent: {}
+[31.402898] (-) TimerEvent: {}
+[31.503198] (-) TimerEvent: {}
+[31.603498] (-) TimerEvent: {}
+[31.703901] (-) TimerEvent: {}
+[31.804207] (-) TimerEvent: {}
+[31.904515] (-) TimerEvent: {}
+[32.004819] (-) TimerEvent: {}
+[32.105124] (-) TimerEvent: {}
+[32.205427] (-) TimerEvent: {}
+[32.305740] (-) TimerEvent: {}
+[32.406096] (-) TimerEvent: {}
+[32.506401] (-) TimerEvent: {}
+[32.606698] (-) TimerEvent: {}
+[32.706995] (-) TimerEvent: {}
+[32.807297] (-) TimerEvent: {}
+[32.907599] (-) TimerEvent: {}
+[33.007896] (-) TimerEvent: {}
+[33.108194] (-) TimerEvent: {}
+[33.208494] (-) TimerEvent: {}
+[33.308793] (-) TimerEvent: {}
+[33.409095] (-) TimerEvent: {}
+[33.509389] (-) TimerEvent: {}
+[33.609683] (-) TimerEvent: {}
+[33.709996] (-) TimerEvent: {}
+[33.810286] (-) TimerEvent: {}
+[33.910586] (-) TimerEvent: {}
+[34.010882] (-) TimerEvent: {}
+[34.111172] (-) TimerEvent: {}
+[34.211471] (-) TimerEvent: {}
+[34.311770] (-) TimerEvent: {}
+[34.412085] (-) TimerEvent: {}
+[34.512442] (-) TimerEvent: {}
+[34.612790] (-) TimerEvent: {}
+[34.713101] (-) TimerEvent: {}
+[34.813394] (-) TimerEvent: {}
+[34.913687] (-) TimerEvent: {}
+[35.013996] (-) TimerEvent: {}
+[35.114299] (-) TimerEvent: {}
+[35.214585] (-) TimerEvent: {}
+[35.314895] (-) TimerEvent: {}
+[35.415189] (-) TimerEvent: {}
+[35.515485] (-) TimerEvent: {}
+[35.615776] (-) TimerEvent: {}
+[35.716408] (-) TimerEvent: {}
+[35.816704] (-) TimerEvent: {}
+[35.916997] (-) TimerEvent: {}
+[36.017289] (-) TimerEvent: {}
+[36.117582] (-) TimerEvent: {}
+[36.217875] (-) TimerEvent: {}
+[36.318171] (-) TimerEvent: {}
+[36.418466] (-) TimerEvent: {}
+[36.518899] (-) TimerEvent: {}
+[36.619195] (-) TimerEvent: {}
+[36.719487] (-) TimerEvent: {}
+[36.819784] (-) TimerEvent: {}
+[36.920096] (-) TimerEvent: {}
+[37.020388] (-) TimerEvent: {}
+[37.120674] (-) TimerEvent: {}
+[37.220959] (-) TimerEvent: {}
+[37.321247] (-) TimerEvent: {}
+[37.421557] (-) TimerEvent: {}
+[37.521850] (-) TimerEvent: {}
+[37.622141] (-) TimerEvent: {}
+[37.722434] (-) TimerEvent: {}
+[37.822722] (-) TimerEvent: {}
+[37.923018] (-) TimerEvent: {}
+[38.023309] (-) TimerEvent: {}
+[38.123606] (-) TimerEvent: {}
+[38.223899] (-) TimerEvent: {}
+[38.324197] (-) TimerEvent: {}
+[38.424490] (-) TimerEvent: {}
+[38.524787] (-) TimerEvent: {}
+[38.625075] (-) TimerEvent: {}
+[38.725378] (-) TimerEvent: {}
+[38.825674] (-) TimerEvent: {}
+[38.925962] (-) TimerEvent: {}
+[39.026252] (-) TimerEvent: {}
+[39.126549] (-) TimerEvent: {}
+[39.226867] (-) TimerEvent: {}
+[39.327171] (-) TimerEvent: {}
+[39.427459] (-) TimerEvent: {}
+[39.527748] (-) TimerEvent: {}
+[39.628058] (-) TimerEvent: {}
+[39.728375] (-) TimerEvent: {}
+[39.828672] (-) TimerEvent: {}
+[39.928966] (-) TimerEvent: {}
+[40.029255] (-) TimerEvent: {}
+[40.129553] (-) TimerEvent: {}
+[40.229849] (-) TimerEvent: {}
+[40.330147] (-) TimerEvent: {}
+[40.430440] (-) TimerEvent: {}
+[40.530751] (-) TimerEvent: {}
+[40.631320] (-) TimerEvent: {}
+[40.731613] (-) TimerEvent: {}
+[40.831989] (-) TimerEvent: {}
+[40.932291] (-) TimerEvent: {}
+[41.032573] (-) TimerEvent: {}
+[41.132861] (-) TimerEvent: {}
+[41.233149] (-) TimerEvent: {}
+[41.333437] (-) TimerEvent: {}
+[41.433726] (-) TimerEvent: {}
+[41.534010] (-) TimerEvent: {}
+[41.634328] (-) TimerEvent: {}
+[41.734628] (-) TimerEvent: {}
+[41.834916] (-) TimerEvent: {}
+[41.935207] (-) TimerEvent: {}
+[42.035495] (-) TimerEvent: {}
+[42.135781] (-) TimerEvent: {}
+[42.236607] (-) TimerEvent: {}
+[42.336894] (-) TimerEvent: {}
+[42.437177] (-) TimerEvent: {}
+[42.537470] (-) TimerEvent: {}
+[42.637763] (-) TimerEvent: {}
+[42.738059] (-) TimerEvent: {}
+[42.838347] (-) TimerEvent: {}
+[42.938637] (-) TimerEvent: {}
+[43.038923] (-) TimerEvent: {}
+[43.139222] (-) TimerEvent: {}
+[43.239517] (-) TimerEvent: {}
+[43.339808] (-) TimerEvent: {}
+[43.440109] (-) TimerEvent: {}
+[43.540394] (-) TimerEvent: {}
+[43.640687] (-) TimerEvent: {}
+[43.741424] (-) TimerEvent: {}
+[43.841729] (-) TimerEvent: {}
+[43.942026] (-) TimerEvent: {}
+[44.042325] (-) TimerEvent: {}
+[44.142615] (-) TimerEvent: {}
+[44.242908] (-) TimerEvent: {}
+[44.343203] (-) TimerEvent: {}
+[44.443497] (-) TimerEvent: {}
+[44.543791] (-) TimerEvent: {}
+[44.644092] (-) TimerEvent: {}
+[44.744389] (-) TimerEvent: {}
+[44.844680] (-) TimerEvent: {}
+[44.944977] (-) TimerEvent: {}
+[45.045277] (-) TimerEvent: {}
+[45.145569] (-) TimerEvent: {}
+[45.245868] (-) TimerEvent: {}
+[45.346408] (-) TimerEvent: {}
+[45.446697] (-) TimerEvent: {}
+[45.546979] (-) TimerEvent: {}
+[45.647274] (-) TimerEvent: {}
+[45.747564] (-) TimerEvent: {}
+[45.847859] (-) TimerEvent: {}
+[45.948169] (-) TimerEvent: {}
+[46.048464] (-) TimerEvent: {}
+[46.148764] (-) TimerEvent: {}
+[46.249068] (-) TimerEvent: {}
+[46.349365] (-) TimerEvent: {}
+[46.449654] (-) TimerEvent: {}
+[46.549947] (-) TimerEvent: {}
+[46.650246] (-) TimerEvent: {}
+[46.750547] (-) TimerEvent: {}
+[46.850840] (-) TimerEvent: {}
+[46.951408] (-) TimerEvent: {}
+[47.051712] (-) TimerEvent: {}
+[47.152013] (-) TimerEvent: {}
+[47.252305] (-) TimerEvent: {}
+[47.352591] (-) TimerEvent: {}
+[47.452876] (-) TimerEvent: {}
+[47.553157] (-) TimerEvent: {}
+[47.653447] (-) TimerEvent: {}
+[47.753924] (-) TimerEvent: {}
+[47.854211] (-) TimerEvent: {}
+[47.954501] (-) TimerEvent: {}
+[48.054793] (-) TimerEvent: {}
+[48.155078] (-) TimerEvent: {}
+[48.255364] (-) TimerEvent: {}
+[48.355649] (-) TimerEvent: {}
+[48.455974] (-) TimerEvent: {}
+[48.556259] (-) TimerEvent: {}
+[48.563837] (mars_rover_systems) StdoutLine: {'line': b'[100%] Built target plant_detector_node_executable\n'}
+[48.573376] (mars_rover_systems) CommandEnded: {'returncode': 0}
+[48.633912] (mars_rover_systems) JobProgress: {'identifier': 'mars_rover_systems', 'progress': 'install'}
+[48.642235] (mars_rover_systems) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/user/ros2_ws/build/mars_rover_systems'], 'cwd': '/home/user/ros2_ws/build/mars_rover_systems', 'env': OrderedDict([('ROS_VERSION', '2'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('GAZEBO_MASTER_URI', 'http://1_simulation:11345'), ('ROS_PYTHON_VERSION', '3'), ('HOSTNAME', '1_xterm'), ('PWD', '/home/user/ros2_ws/build/mars_rover_systems'), ('PORT', '4000'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('ROS_IP', ''), ('HOME', '/home/user'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('LANG', 'en_US.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/tracetools:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/home/simulations/ros2_sims_ws/install/test_tracetools:/home/simulations/ros2_sims_ws/install/ros2_callback_visualiser:/home/simulations/ros2_sims_ws/install/rclpy:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins:/home/simulations/ros2_sims_ws/install/leo_description:/home/user/ros2_ws/install/mars_rover_systems:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description:/home/simulations/ros2_sims_ws/install/robot_description'), ('CMAKE_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/tracetools:/home/simulations/ros2_sims_ws/install/test_tracetools:/home/simulations/ros2_sims_ws/install/ros2_callback_visualiser:/home/simulations/ros2_sims_ws/install/rclpy:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins:/home/simulations/ros2_sims_ws/install/leo_description:/home/user/ros2_ws/install/mars_rover_systems:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo'), ('COLCON_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install:/home/user/ros2_ws/install'), ('GAZEBO_MASTER_PORT', '11345'), ('NVM_DIR', '/usr/local/share/shell/.nvm'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PYTHONPATH', '/home/simulations/ros2_sims_ws/install/tracetools_test/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_launch/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/ros2trace/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_trace/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/ros2trace_analysis/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_analysis/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/tracetools_read/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/test_tracetools_launch/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/rclpy/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/leo_description/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/simulations/public_sim_ws/src/all/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/all/kinematics_course_utils/kinematics'), ('COLCON', '1'), ('TERM', 'xterm-color'), ('ROBOT_DESCRIPTION_PATH', '/home/simulations/ros2_sims_ws/install/robot_description'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('SNAPCRAFT_BUILD_ENVIRONMENT', 'host'), ('GAZEBO_MASTER_HOSTNAME', '1_simulation'), ('DISPLAY', ':1'), ('SHLVL', '2'), ('NVM_CD_FLAGS', ''), ('ROS_MASTER_URI', 'http://1_simulation:11311'), ('ROS_HOSTNAME', '1_xterm'), ('LD_LIBRARY_PATH', '/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/tracetools/lib:/home/simulations/ros2_sims_ws/install/rclpy/lib:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins/lib:/home/simulations/ros2_sims_ws/install/leo_description/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('ROS_LOCALHOST_ONLY', '0'), ('SLOT_SHELL_START_ID', '0'), ('SLOT_PREFIX', 'c94acfa3-ad85-4a8e-90a2-377ef2f41956'), ('LC_ALL', 'C'), ('SOURCE_ROS1_WS', ''), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-9/models:/usr/share/gazebo/models_robox'), ('SLOT_JENKINS_PORT', '25073'), ('SLOT_SYSTEMD', 'False'), ('PATH', '/opt/ros/humble/bin:/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/user/.cargo/bin:/home/user/.cargo/bin'), ('SELECTED_ROS_DISTRO', 'humble'), ('NVM_BIN', '/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin'), ('NODE_VERSION', 'v8.17.0'), ('DEBIAN_FRONTEND', 'noninteractive'), ('ROS_DISTRO', 'humble'), ('GAZEBO_VERBOSE', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('OLDPWD', '/home/user'), ('SOURCE_ROS2_WS', 'True'), ('SLOT_ROSBRIDGE_PORT', '20001'), ('_', '/usr/bin/env')]), 'shell': False}
+[48.650223] (mars_rover_systems) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[48.650438] (mars_rover_systems) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/heartbeat_executable\n'}
+[48.651035] (mars_rover_systems) StdoutLine: {'line': b'-- Set runtime path of "/home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/heartbeat_executable" to ""\n'}
+[48.651185] (mars_rover_systems) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/heartbeat_executable_node\n'}
+[48.651869] (mars_rover_systems) StdoutLine: {'line': b'-- Set runtime path of "/home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/heartbeat_executable_node" to ""\n'}
+[48.652042] (mars_rover_systems) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/subscriber_obstacle_detector_executable\n'}
+[48.656321] (-) TimerEvent: {}
+[48.659976] (mars_rover_systems) StdoutLine: {'line': b'-- Set runtime path of "/home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/subscriber_obstacle_detector_executable" to ""\n'}
+[48.660138] (mars_rover_systems) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/publish_mars_rover_move_executable\n'}
+[48.662259] (mars_rover_systems) StdoutLine: {'line': b'-- Set runtime path of "/home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/publish_mars_rover_move_executable" to ""\n'}
+[48.662416] (mars_rover_systems) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/publish_mars_rover_signal_handlers_executable\n'}
+[48.665075] (mars_rover_systems) StdoutLine: {'line': b'-- Set runtime path of "/home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/publish_mars_rover_signal_handlers_executable" to ""\n'}
+[48.665194] (mars_rover_systems) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/plant_detector_node_executable\n'}
+[48.672843] (mars_rover_systems) StdoutLine: {'line': b'-- Set runtime path of "/home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/plant_detector_node_executable" to ""\n'}
+[48.673007] (mars_rover_systems) StdoutLine: {'line': b'-- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems//launch\n'}
+[48.673115] (mars_rover_systems) StdoutLine: {'line': b'-- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems//launch/two_rover_heartbeat.launch.py\n'}
+[48.673184] (mars_rover_systems) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/mars_rover_systems/share/ament_index/resource_index/package_run_dependencies/mars_rover_systems\n'}
+[48.673319] (mars_rover_systems) StdoutLine: {'line': b'-- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/ament_index/resource_index/parent_prefix_path/mars_rover_systems\n'}
+[48.673418] (mars_rover_systems) StdoutLine: {'line': b'-- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/environment/ament_prefix_path.sh\n'}
+[48.673482] (mars_rover_systems) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/environment/ament_prefix_path.dsv\n'}
+[48.673612] (mars_rover_systems) StdoutLine: {'line': b'-- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/environment/path.sh\n'}
+[48.673672] (mars_rover_systems) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/environment/path.dsv\n'}
+[48.673783] (mars_rover_systems) StdoutLine: {'line': b'-- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/local_setup.bash\n'}
+[48.673955] (mars_rover_systems) StdoutLine: {'line': b'-- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/local_setup.sh\n'}
+[48.674018] (mars_rover_systems) StdoutLine: {'line': b'-- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/local_setup.zsh\n'}
+[48.674088] (mars_rover_systems) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/local_setup.dsv\n'}
+[48.674195] (mars_rover_systems) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/package.dsv\n'}
+[48.674302] (mars_rover_systems) StdoutLine: {'line': b'-- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/ament_index/resource_index/packages/mars_rover_systems\n'}
+[48.674421] (mars_rover_systems) StdoutLine: {'line': b'-- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/cmake/mars_rover_systemsConfig.cmake\n'}
+[48.674527] (mars_rover_systems) StdoutLine: {'line': b'-- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/cmake/mars_rover_systemsConfig-version.cmake\n'}
+[48.674597] (mars_rover_systems) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/package.xml\n'}
+[48.676636] (mars_rover_systems) CommandEnded: {'returncode': 0}
+[48.756442] (-) TimerEvent: {}
+[48.758929] (mars_rover_systems) JobEnded: {'identifier': 'mars_rover_systems', 'rc': 0}
+[48.759720] (-) EventReactorShutdown: {}

@@ -1,0 +1,10 @@
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/heartbeat.cpp:[m[K In function '[01m[Kint main(int, char**)[m[K':
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/heartbeat.cpp:28:14:[m[K [01;31m[Kerror: [m[Kexpected '[01m[K}[m[K' at end of input
+   28 |     return 0;
+      |              [01;31m[K^[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/heartbeat.cpp:7:1:[m[K [01;36m[Knote: [m[Kto match this '[01m[K{[m[K'
+    7 | [01;36m[K{[m[K
+      | [01;36m[K^[m[K
+gmake[2]: *** [CMakeFiles/heartbeat_executable.dir/build.make:76: CMakeFiles/heartbeat_executable.dir/src/heartbeat.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/heartbeat_executable.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

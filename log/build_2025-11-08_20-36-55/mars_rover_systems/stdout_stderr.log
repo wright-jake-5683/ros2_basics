@@ -1,0 +1,88 @@
+[35m[1mConsolidate compiler generated dependencies of target autonomous_exploration_executable[0m
+[ 11%] Built target plant_detector_lib
+[ 22%] Built target publish_mars_rover_signal_handlers_executable
+[ 33%] Built target heartbeat_executable_node
+[ 55%] Built target publish_mars_rover_move_executable
+[ 55%] Built target heartbeat_executable
+[ 66%] Built target subscriber_obstacle_detector_executable
+[ 72%] [32mBuilding CXX object CMakeFiles/autonomous_exploration_executable.dir/src/autonomous_exploration.cpp.o[0m
+[ 77%] [32mBuilding CXX object CMakeFiles/plant_detector_with_custom_interface_executable.dir/src/plant_detector_with_custom_interface.cpp.o[0m
+[ 88%] Built target plant_detector_node_executable
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/plant_detector_with_custom_interface.cpp:3:10:[m[K [01;31m[Kfatal error: [m[Knav_msgs/msg/odometry.hpp: No such file or directory
+    3 | #include [01;31m[K<nav_msgs/msg/odometry.hpp>[m[K  // Import Odometry message type
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/plant_detector_with_custom_interface_executable.dir/build.make:76: CMakeFiles/plant_detector_with_custom_interface_executable.dir/src/plant_detector_with_custom_interface.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:361: CMakeFiles/plant_detector_with_custom_interface_executable.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:[m[K In constructor '[01m[KAutoExploreNode::AutoExploreNode(const string&)[m[K':
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:14:28:[m[K [01;31m[Kerror: [m[Kclass '[01m[KAutoExploreNode[m[K' does not have any field named '[01m[Knode_name_[m[K'
+   14 |         : Node(node_name), [01;31m[Knode_name_[m[K(node_name)
+      |                            [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:20:49:[m[K [01;31m[Kerror: [m[K'[01m[Kodom_callback[m[K' is not a member of '[01m[Knav_msgs::msg::Odometry[m[K' {aka '[01m[Knav_msgs::msg::Odometry_<std::allocator<void> >[m[K'}
+   20 |             std::bind(&nav_msgs::msg::Odometry::[01;31m[Kodom_callback[m[K, this, std::placeholders::_1));
+      |                                                 [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:27:24:[m[K [01;31m[Kerror: [m[K'[01m[KObstacleDetectorNode[m[K' has not been declared
+   27 |             std::bind(&[01;31m[KObstacleDetectorNode[m[K::laserscan_callback, this, std::placeholders::_1)
+      |                        [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:4[m[K:
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:32:56:[m[K [01;31m[Kerror: [m[K'[01m[Knode_name_[m[K' was not declared in this scope; did you mean '[01m[Knode_name[m[K'?
+   32 |         RCLCPP_INFO(this->get_logger(), "%s Ready...", [01;31m[Knode_name_[m[K.c_str());
+      |                                                        [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:[m[K In member function '[01m[Kvoid AutoExploreNode::laserscan_callback(const SharedPtr&)[m[K':
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:52:38:[m[K [01;31m[Kerror: [m[Kexpected '[01m[K,[m[K' before '[01m[K->[m[K' token
+   52 |             int obstacle_index = [msg[01;31m[K->[m[Kranges]() -> int {
+      |                                      [01;31m[K^~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:52:38:[m[K [01;31m[Kerror: [m[Kexpected identifier before '[01m[K->[m[K' token
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:[m[K In lambda function:
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:53:33:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: '[01m[Kint[m[K' and '[01m[Kstd::vector<float>::size_type[m[K' {aka '[01m[Klong unsigned int[m[K'} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+   53 |                 for (int i=0; [01;35m[Ki < msg->ranges.size()[m[K; i++)
+      |                               [01;35m[K~~^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:55:43:[m[K [01;31m[Kerror: [m[K'[01m[Kmin_distance[m[K' is not captured
+   55 |                     if (msg->ranges[i] == [01;31m[Kmin_distance[m[K)
+      |                                           [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:52:46:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+   52 |             int obstacle_index = [msg->ranges[01;36m[K][m[K() -> int {
+      |                                              [01;36m[K^[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:47:15:[m[K [01;36m[Knote: [m[K'[01m[Kfloat min_distance[m[K' declared here
+   47 |         float [01;36m[Kmin_distance[m[K = *std::min_element(msg->ranges.begin(), msg->ranges.end());
+      |               [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:[m[K In member function '[01m[Kvoid AutoExploreNode::laserscan_callback(const SharedPtr&)[m[K':
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:60:13:[m[K [01;31m[Kerror: [m[Kcannot convert '[01m[KAutoExploreNode::laserscan_callback(const SharedPtr&)::<lambda()>[m[K' to '[01m[Kint[m[K' in initialization
+   60 |             [01;31m[K}[m[K;
+      |             [01;31m[K^[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:63:13:[m[K [01;31m[Kerror: [m[K'[01m[Kangle_of_index[m[K' was not declared in this scope
+   63 |             [01;31m[Kangle_of_index[m[K = msg->angle_min + (obstacle_index * msg->angle.increment);
+      |             [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:63:70:[m[K [01;31m[Kerror: [m[K'[01m[Kusing element_type = struct sensor_msgs::msg::LaserScan_<std::allocator<void> >[m[K' {aka '[01m[Kstruct sensor_msgs::msg::LaserScan_<std::allocator<void> >[m[K'} has no member named '[01m[Kangle[m[K'
+   63 |             angle_of_index = msg->angle_min + (obstacle_index * msg->[01;31m[Kangle[m[K.increment);
+      |                                                                      [01;31m[K^~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:4[m[K:
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:70:78:[m[K [01;31m[Kerror: [m[K'[01m[Kobstacle_index[m[K' was not declared in this scope
+   70 |         RCLCPP_INFO(this->get_logger(), "Minimum distance index: %i meters", [01;31m[Kobstacle_index[m[K);
+      |                                                                              [01;31m[K^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/autonomous_exploration_executable.dir/build.make:76: CMakeFiles/autonomous_exploration_executable.dir/src/autonomous_exploration.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:335: CMakeFiles/autonomous_exploration_executable.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

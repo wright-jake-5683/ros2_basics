@@ -1,0 +1,20 @@
+[0.124s] Invoking command in '/home/user/ros2_ws/build/basics_ros2_multithreading': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/basics_ros2_multithreading -- -j8 -l8
+[5.431s] [35m[1mConsolidate compiler generated dependencies of target function[0m
+[5.431s] [35m[1mConsolidate compiler generated dependencies of target callback_spinonce_function[0m
+[5.431s] [35m[1mConsolidate compiler generated dependencies of target callback_function[0m
+[5.432s] [35m[1mConsolidate compiler generated dependencies of target function2[0m
+[5.434s] [35m[1mConsolidate compiler generated dependencies of target plant_detector[0m
+[5.445s] [  8%] [32mBuilding CXX object CMakeFiles/plant_detector_multithreading.dir/src/plant_detector_multithreading.cpp.o[0m
+[6.374s] [ 58%] Built target callback_spinonce_function
+[6.374s] [ 58%] Built target callback_function
+[6.374s] [ 58%] Built target function2
+[6.374s] [ 75%] Built target function
+[6.895s] [ 91%] Built target plant_detector
+[16.022s] [01m[K/home/user/ros2_ws/src/basics_ros2_multithreading/src/plant_detector_multithreading.cpp:4:10:[m[K [01;31m[Kfatal error: [m[Kstd_srvs/srv/trigger.hpp: No such file or directory
+[16.022s]     4 | #include [01;31m[K<std_srvs/srv/trigger.hpp>[m[K
+[16.022s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[16.022s] compilation terminated.
+[16.025s] gmake[2]: *** [CMakeFiles/plant_detector_multithreading.dir/build.make:76: CMakeFiles/plant_detector_multithreading.dir/src/plant_detector_multithreading.cpp.o] Error 1
+[16.025s] gmake[1]: *** [CMakeFiles/Makefile2:277: CMakeFiles/plant_detector_multithreading.dir/all] Error 2
+[16.025s] gmake: *** [Makefile:146: all] Error 2
+[16.027s] Invoked command in '/home/user/ros2_ws/build/basics_ros2_multithreading' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/basics_ros2_multithreading -- -j8 -l8

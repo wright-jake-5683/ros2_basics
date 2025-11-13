@@ -1,0 +1,77 @@
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/plant_detector_with_custom_interface.cpp:3:10:[m[K [01;31m[Kfatal error: [m[Knav_msgs/msg/odometry.hpp: No such file or directory
+    3 | #include [01;31m[K<nav_msgs/msg/odometry.hpp>[m[K  // Import Odometry message type
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/plant_detector_with_custom_interface_executable.dir/build.make:76: CMakeFiles/plant_detector_with_custom_interface_executable.dir/src/plant_detector_with_custom_interface.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:361: CMakeFiles/plant_detector_with_custom_interface_executable.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:34:26:[m[K [01;31m[Kerror: [m[K'[01m[Ksensor_msgs[m[K' was not declared in this scope
+   34 |     rclcpp::Subscription<[01;31m[Ksensor_msgs[m[K::msg::LaserScan>::SharedPtr laser_subscriber_;
+      |                          [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:34:53:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   34 |     rclcpp::Subscription<sensor_msgs::msg::LaserScan[01;31m[K>[m[K::SharedPtr laser_subscriber_;
+      |                                                     [01;31m[K^[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:34:53:[m[K [01;31m[Kerror: [m[Ktemplate argument 3 is invalid
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:34:53:[m[K [01;31m[Kerror: [m[Ktemplate argument 4 is invalid
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:34:53:[m[K [01;31m[Kerror: [m[Ktemplate argument 5 is invalid
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:34:56:[m[K [01;31m[Kerror: [m[Kexpected '[01m[K;[m[K' at end of member declaration
+   34 |     rclcpp::Subscription<sensor_msgs::msg::LaserScan>::[01;31m[KSharedPtr[m[K laser_subscriber_;
+      |                                                        [01;31m[K^~~~~~~~~[m[K
+      |                                                                 [32m[K;[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:34:66:[m[K [01;31m[Kerror: [m[K'[01m[Klaser_subscriber_[m[K' does not name a type
+   34 |     rclcpp::Subscription<sensor_msgs::msg::LaserScan>::SharedPtr [01;31m[Klaser_subscriber_[m[K;
+      |                                                                  [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:41:35:[m[K [01;31m[Kerror: [m[K'[01m[Ksensor_msgs[m[K' does not name a type
+   41 |     void laserscan_callback(const [01;31m[Ksensor_msgs[m[K::msg::LaserScan::SharedPtr &msg)
+      |                                   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:41:51:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before '[01m[K::[m[K' token
+   41 |     void laserscan_callback(const sensor_msgs::msg[01;31m[K::[m[KLaserScan::SharedPtr &msg)
+      |                                                   [01;31m[K^~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:41:51:[m[K [01;31m[Kerror: [m[Kexpected '[01m[K)[m[K' before '[01m[K::[m[K' token
+   41 |     void laserscan_callback[34m[K([m[Kconst sensor_msgs::msg[01;31m[K:[m[K[32m[K:[m[KLaserScan::SharedPtr &msg)
+      |                            [34m[K~[m[K                      [01;31m[K^[m[K[32m[K~[m[K
+      |                                                   [32m[K)[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:41:48:[m[K [01;31m[Kerror: [m[Kexpected '[01m[K;[m[K' at end of member declaration
+   41 |     void laserscan_callback(const sensor_msgs::[01;31m[Kmsg[m[K::LaserScan::SharedPtr &msg)
+      |                                                [01;31m[K^~~[m[K
+      |                                                   [32m[K;[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:41:53:[m[K [01;31m[Kerror: [m[K'[01m[KLaserScan[m[K' in namespace '[01m[K::[m[K' does not name a type
+   41 |     void laserscan_callback(const sensor_msgs::msg::[01;31m[KLaserScan[m[K::SharedPtr &msg)
+      |                                                     [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:[m[K In constructor '[01m[KAutoExploreNode::AutoExploreNode(const string&)[m[K':
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:11:28:[m[K [01;31m[Kerror: [m[Kclass '[01m[KAutoExploreNode[m[K' does not have any field named '[01m[Knode_name_[m[K'
+   11 |         : Node(node_name), [01;31m[Knode_name_[m[K(node_name)
+      |                            [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:17:49:[m[K [01;31m[Kerror: [m[K'[01m[Kodom_callback[m[K' is not a member of '[01m[Knav_msgs::msg::Odometry[m[K' {aka '[01m[Knav_msgs::msg::Odometry_<std::allocator<void> >[m[K'}
+   17 |             std::bind(&nav_msgs::msg::Odometry::[01;31m[Kodom_callback[m[K, this, std::placeholders::_1));
+      |                                                 [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:21:9:[m[K [01;31m[Kerror: [m[K'[01m[Klaser_subscriber_[m[K' was not declared in this scope
+   21 |         [01;31m[Klaser_subscriber_[m[K = this->create_subscription<sensor_msgs::msg::LaserScan>(
+      |         [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:21:55:[m[K [01;31m[Kerror: [m[K'[01m[Ksensor_msgs[m[K' was not declared in this scope
+   21 |         laser_subscriber_ = this->create_subscription<[01;31m[Ksensor_msgs[m[K::msg::LaserScan>(
+      |                                                       [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:21:35:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+   21 |         laser_subscriber_ = this->[01;31m[Kcreate_subscription<sensor_msgs::msg::LaserScan>[m[K(
+      |                                   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:24:24:[m[K [01;31m[Kerror: [m[K'[01m[KObstacleDetectorNode[m[K' has not been declared
+   24 |             std::bind(&[01;31m[KObstacleDetectorNode[m[K::laserscan_callback, this, std::placeholders::_1)
+      |                        [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:4[m[K:
+[01m[K/home/user/ros2_ws/src/mars_rover_systems/src/autonomous_exploration.cpp:29:56:[m[K [01;31m[Kerror: [m[K'[01m[Knode_name_[m[K' was not declared in this scope; did you mean '[01m[Knode_name[m[K'?
+   29 |         RCLCPP_INFO(this->get_logger(), "%s Ready...", [01;31m[Knode_name_[m[K.c_str());
+      |                                                        [01;31m[K^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/autonomous_exploration_executable.dir/build.make:76: CMakeFiles/autonomous_exploration_executable.dir/src/autonomous_exploration.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:335: CMakeFiles/autonomous_exploration_executable.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

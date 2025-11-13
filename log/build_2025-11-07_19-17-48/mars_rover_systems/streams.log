@@ -1,0 +1,42 @@
+[0.016s] Invoking command in '/home/user/ros2_ws/build/mars_rover_systems': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/mars_rover_systems -- -j8 -l8
+[0.058s] [35m[1mConsolidate compiler generated dependencies of target plant_detector_lib[0m
+[0.060s] [35m[1mConsolidate compiler generated dependencies of target heartbeat_executable[0m
+[0.064s] [35m[1mConsolidate compiler generated dependencies of target publish_mars_rover_move_executable[0m
+[0.064s] [35m[1mConsolidate compiler generated dependencies of target subscriber_obstacle_detector_executable[0m
+[0.064s] [35m[1mConsolidate compiler generated dependencies of target heartbeat_executable_node[0m
+[0.067s] [35m[1mConsolidate compiler generated dependencies of target publish_mars_rover_signal_handlers_executable[0m
+[0.081s] [ 14%] Built target plant_detector_lib
+[0.085s] [ 28%] Built target heartbeat_executable
+[0.090s] [ 42%] Built target heartbeat_executable_node
+[0.092s] [ 57%] Built target subscriber_obstacle_detector_executable
+[0.094s] [ 71%] Built target publish_mars_rover_move_executable
+[0.095s] [35m[1mConsolidate compiler generated dependencies of target plant_detector_node_executable[0m
+[0.095s] [ 85%] Built target publish_mars_rover_signal_handlers_executable
+[0.116s] [100%] Built target plant_detector_node_executable
+[0.125s] Invoked command in '/home/user/ros2_ws/build/mars_rover_systems' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/mars_rover_systems -- -j8 -l8
+[0.196s] Invoking command in '/home/user/ros2_ws/build/mars_rover_systems': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/mars_rover_systems
+[0.203s] -- Install configuration: ""
+[0.203s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/heartbeat_executable
+[0.203s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/heartbeat_executable_node
+[0.203s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/subscriber_obstacle_detector_executable
+[0.204s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/publish_mars_rover_move_executable
+[0.204s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/publish_mars_rover_signal_handlers_executable
+[0.204s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/lib/mars_rover_systems/plant_detector_node_executable
+[0.205s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems//launch
+[0.205s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems//launch/two_rover_heartbeat.launch.py
+[0.205s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/ament_index/resource_index/package_run_dependencies/mars_rover_systems
+[0.205s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/ament_index/resource_index/parent_prefix_path/mars_rover_systems
+[0.205s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/environment/ament_prefix_path.sh
+[0.205s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/environment/ament_prefix_path.dsv
+[0.205s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/environment/path.sh
+[0.205s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/environment/path.dsv
+[0.205s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/local_setup.bash
+[0.206s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/local_setup.sh
+[0.206s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/local_setup.zsh
+[0.206s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/local_setup.dsv
+[0.206s] -- Installing: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/package.dsv
+[0.206s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/ament_index/resource_index/packages/mars_rover_systems
+[0.206s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/cmake/mars_rover_systemsConfig.cmake
+[0.206s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/cmake/mars_rover_systemsConfig-version.cmake
+[0.206s] -- Up-to-date: /home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/package.xml
+[0.207s] Invoked command in '/home/user/ros2_ws/build/mars_rover_systems' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/mars_rover_systems

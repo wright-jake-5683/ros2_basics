@@ -1,0 +1,415 @@
+[1.530s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[1.530s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, lookup_in_workspace=False, cargo_args=None, clean_build=False, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7f0bfd481c90>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f0bfd481120>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f0bfd481120>>, mixin_verb=('build',))
+[13.555s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[13.556s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[13.556s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[13.556s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[13.556s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[13.556s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[13.556s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/user/ros2_ws'
+[13.556s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[13.556s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[13.556s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[13.556s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[13.556s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[13.556s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[13.556s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[13.556s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ament_cargo']
+[13.556s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ament_cargo'
+[13.556s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[13.557s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[13.761s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cargo', 'cmake', 'python']
+[13.761s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cargo'
+[13.761s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[13.761s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[13.761s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[13.761s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[13.761s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[13.761s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[13.761s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ament_cargo']
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ament_cargo'
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[13.762s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cargo', 'cmake', 'python']
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cargo'
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files) by extensions ['ignore', 'ignore_ament_install']
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files) by extension 'ignore'
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files) by extension 'ignore_ament_install'
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files) by extensions ['colcon_pkg']
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files) by extension 'colcon_pkg'
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files) by extensions ['colcon_meta']
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files) by extension 'colcon_meta'
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files) by extensions ['ament_cargo']
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files) by extension 'ament_cargo'
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files) by extensions ['ros']
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files) by extension 'ros'
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files) by extensions ['cargo', 'cmake', 'python']
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files) by extension 'cargo'
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files) by extension 'cmake'
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files) by extension 'python'
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files) by extensions ['python_setup_py']
+[13.763s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files) by extension 'python_setup_py'
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/plant_detector) by extensions ['ignore', 'ignore_ament_install']
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/plant_detector) by extension 'ignore'
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/plant_detector) by extension 'ignore_ament_install'
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/plant_detector) by extensions ['colcon_pkg']
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/plant_detector) by extension 'colcon_pkg'
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/plant_detector) by extensions ['colcon_meta']
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/plant_detector) by extension 'colcon_meta'
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/plant_detector) by extensions ['ament_cargo']
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/plant_detector) by extension 'ament_cargo'
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/plant_detector) by extensions ['ros']
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/plant_detector) by extension 'ros'
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/plant_detector) by extensions ['cargo', 'cmake', 'python']
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/plant_detector) by extension 'cargo'
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/plant_detector) by extension 'cmake'
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/plant_detector) by extension 'python'
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/plant_detector) by extensions ['python_setup_py']
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/plant_detector) by extension 'python_setup_py'
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/text_detector) by extensions ['ignore', 'ignore_ament_install']
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/text_detector) by extension 'ignore'
+[13.764s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/text_detector) by extension 'ignore_ament_install'
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/text_detector) by extensions ['colcon_pkg']
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/text_detector) by extension 'colcon_pkg'
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/text_detector) by extensions ['colcon_meta']
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/text_detector) by extension 'colcon_meta'
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/text_detector) by extensions ['ament_cargo']
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/text_detector) by extension 'ament_cargo'
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/text_detector) by extensions ['ros']
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/text_detector) by extension 'ros'
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/text_detector) by extensions ['cargo', 'cmake', 'python']
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/text_detector) by extension 'cargo'
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/text_detector) by extension 'cmake'
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/text_detector) by extension 'python'
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/text_detector) by extensions ['python_setup_py']
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basic_ros2_extra_files/text_detector) by extension 'python_setup_py'
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basics_ros2_multithreading) by extensions ['ignore', 'ignore_ament_install']
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basics_ros2_multithreading) by extension 'ignore'
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basics_ros2_multithreading) by extension 'ignore_ament_install'
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basics_ros2_multithreading) by extensions ['colcon_pkg']
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basics_ros2_multithreading) by extension 'colcon_pkg'
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basics_ros2_multithreading) by extensions ['colcon_meta']
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basics_ros2_multithreading) by extension 'colcon_meta'
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basics_ros2_multithreading) by extensions ['ament_cargo']
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basics_ros2_multithreading) by extension 'ament_cargo'
+[13.765s] Level 1:colcon.colcon_core.package_identification:_identify(src/basics_ros2_multithreading) by extensions ['ros']
+[13.766s] Level 1:colcon.colcon_core.package_identification:_identify(src/basics_ros2_multithreading) by extension 'ros'
+[13.769s] DEBUG:colcon.colcon_core.package_identification:Package 'src/basics_ros2_multithreading' with type 'ros.ament_cmake' and name 'basics_ros2_multithreading'
+[13.769s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[13.770s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extension 'ignore'
+[13.770s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extension 'ignore_ament_install'
+[13.770s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extensions ['colcon_pkg']
+[13.770s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extension 'colcon_pkg'
+[13.770s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extensions ['colcon_meta']
+[13.770s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extension 'colcon_meta'
+[13.770s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extensions ['ament_cargo']
+[13.770s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extension 'ament_cargo'
+[13.770s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extensions ['ros']
+[13.770s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom_interfaces) by extension 'ros'
+[13.771s] DEBUG:colcon.colcon_core.package_identification:Package 'src/custom_interfaces' with type 'ros.ament_cmake' and name 'custom_interfaces'
+[13.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_rover_systems) by extensions ['ignore', 'ignore_ament_install']
+[13.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_rover_systems) by extension 'ignore'
+[13.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_rover_systems) by extension 'ignore_ament_install'
+[13.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_rover_systems) by extensions ['colcon_pkg']
+[13.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_rover_systems) by extension 'colcon_pkg'
+[13.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_rover_systems) by extensions ['colcon_meta']
+[13.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_rover_systems) by extension 'colcon_meta'
+[13.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_rover_systems) by extensions ['ament_cargo']
+[13.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_rover_systems) by extension 'ament_cargo'
+[13.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_rover_systems) by extensions ['ros']
+[13.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_rover_systems) by extension 'ros'
+[13.772s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mars_rover_systems' with type 'ros.ament_cmake' and name 'mars_rover_systems'
+[13.772s] Level 1:colcon.colcon_core.package_identification:_identify(src/topics_quiz) by extensions ['ignore', 'ignore_ament_install']
+[13.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/topics_quiz) by extension 'ignore'
+[13.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/topics_quiz) by extension 'ignore_ament_install'
+[13.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/topics_quiz) by extensions ['colcon_pkg']
+[13.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/topics_quiz) by extension 'colcon_pkg'
+[13.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/topics_quiz) by extensions ['colcon_meta']
+[13.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/topics_quiz) by extension 'colcon_meta'
+[13.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/topics_quiz) by extensions ['ament_cargo']
+[13.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/topics_quiz) by extension 'ament_cargo'
+[13.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/topics_quiz) by extensions ['ros']
+[13.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/topics_quiz) by extension 'ros'
+[13.774s] DEBUG:colcon.colcon_core.package_identification:Package 'src/topics_quiz' with type 'ros.ament_cmake' and name 'topics_quiz'
+[13.774s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[13.774s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[13.774s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[13.774s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[13.774s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[13.898s] Level 5:colcon.colcon_core.verb:set package 'basics_ros2_multithreading' build argument 'lookup_in_workspace' from command line to 'False'
+[13.898s] Level 5:colcon.colcon_core.verb:set package 'basics_ros2_multithreading' build argument 'cargo_args' from command line to 'None'
+[13.898s] Level 5:colcon.colcon_core.verb:set package 'basics_ros2_multithreading' build argument 'clean_build' from command line to 'False'
+[13.898s] Level 5:colcon.colcon_core.verb:set package 'basics_ros2_multithreading' build argument 'cmake_args' from command line to 'None'
+[13.898s] Level 5:colcon.colcon_core.verb:set package 'basics_ros2_multithreading' build argument 'cmake_target' from command line to 'None'
+[13.898s] Level 5:colcon.colcon_core.verb:set package 'basics_ros2_multithreading' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[13.898s] Level 5:colcon.colcon_core.verb:set package 'basics_ros2_multithreading' build argument 'cmake_clean_cache' from command line to 'False'
+[13.898s] Level 5:colcon.colcon_core.verb:set package 'basics_ros2_multithreading' build argument 'cmake_clean_first' from command line to 'False'
+[13.898s] Level 5:colcon.colcon_core.verb:set package 'basics_ros2_multithreading' build argument 'cmake_force_configure' from command line to 'False'
+[13.898s] Level 5:colcon.colcon_core.verb:set package 'basics_ros2_multithreading' build argument 'ament_cmake_args' from command line to 'None'
+[13.898s] Level 5:colcon.colcon_core.verb:set package 'basics_ros2_multithreading' build argument 'catkin_cmake_args' from command line to 'None'
+[13.898s] Level 5:colcon.colcon_core.verb:set package 'basics_ros2_multithreading' build argument 'catkin_skip_building_tests' from command line to 'False'
+[13.898s] DEBUG:colcon.colcon_core.verb:Building package 'basics_ros2_multithreading' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/ros2_ws/build/basics_ros2_multithreading', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/ros2_ws/install/basics_ros2_multithreading', 'lookup_in_workspace': False, 'merge_install': False, 'path': '/home/user/ros2_ws/src/basics_ros2_multithreading', 'symlink_install': False, 'test_result_base': None}
+[13.899s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'lookup_in_workspace' from command line to 'False'
+[13.899s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cargo_args' from command line to 'None'
+[13.899s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'clean_build' from command line to 'False'
+[13.899s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_args' from command line to 'None'
+[13.899s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_target' from command line to 'None'
+[13.899s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[13.899s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[13.899s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[13.899s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[13.899s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[13.899s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[13.899s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[13.899s] DEBUG:colcon.colcon_core.verb:Building package 'custom_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/ros2_ws/build/custom_interfaces', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/ros2_ws/install/custom_interfaces', 'lookup_in_workspace': False, 'merge_install': False, 'path': '/home/user/ros2_ws/src/custom_interfaces', 'symlink_install': False, 'test_result_base': None}
+[13.899s] Level 5:colcon.colcon_core.verb:set package 'topics_quiz' build argument 'lookup_in_workspace' from command line to 'False'
+[13.899s] Level 5:colcon.colcon_core.verb:set package 'topics_quiz' build argument 'cargo_args' from command line to 'None'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'topics_quiz' build argument 'clean_build' from command line to 'False'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'topics_quiz' build argument 'cmake_args' from command line to 'None'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'topics_quiz' build argument 'cmake_target' from command line to 'None'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'topics_quiz' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'topics_quiz' build argument 'cmake_clean_cache' from command line to 'False'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'topics_quiz' build argument 'cmake_clean_first' from command line to 'False'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'topics_quiz' build argument 'cmake_force_configure' from command line to 'False'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'topics_quiz' build argument 'ament_cmake_args' from command line to 'None'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'topics_quiz' build argument 'catkin_cmake_args' from command line to 'None'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'topics_quiz' build argument 'catkin_skip_building_tests' from command line to 'False'
+[13.900s] DEBUG:colcon.colcon_core.verb:Building package 'topics_quiz' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/ros2_ws/build/topics_quiz', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/ros2_ws/install/topics_quiz', 'lookup_in_workspace': False, 'merge_install': False, 'path': '/home/user/ros2_ws/src/topics_quiz', 'symlink_install': False, 'test_result_base': None}
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'mars_rover_systems' build argument 'lookup_in_workspace' from command line to 'False'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'mars_rover_systems' build argument 'cargo_args' from command line to 'None'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'mars_rover_systems' build argument 'clean_build' from command line to 'False'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'mars_rover_systems' build argument 'cmake_args' from command line to 'None'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'mars_rover_systems' build argument 'cmake_target' from command line to 'None'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'mars_rover_systems' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'mars_rover_systems' build argument 'cmake_clean_cache' from command line to 'False'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'mars_rover_systems' build argument 'cmake_clean_first' from command line to 'False'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'mars_rover_systems' build argument 'cmake_force_configure' from command line to 'False'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'mars_rover_systems' build argument 'ament_cmake_args' from command line to 'None'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'mars_rover_systems' build argument 'catkin_cmake_args' from command line to 'None'
+[13.900s] Level 5:colcon.colcon_core.verb:set package 'mars_rover_systems' build argument 'catkin_skip_building_tests' from command line to 'False'
+[13.900s] DEBUG:colcon.colcon_core.verb:Building package 'mars_rover_systems' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/ros2_ws/build/mars_rover_systems', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/ros2_ws/install/mars_rover_systems', 'lookup_in_workspace': False, 'merge_install': False, 'path': '/home/user/ros2_ws/src/mars_rover_systems', 'symlink_install': False, 'test_result_base': None}
+[13.901s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[13.902s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[13.902s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/ros2_ws/src/custom_interfaces' with build type 'ament_cmake'
+[13.902s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/ros2_ws/src/custom_interfaces'
+[13.982s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[13.982s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[13.982s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[14.042s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/ros2_ws/src/basics_ros2_multithreading' with build type 'ament_cmake'
+[14.042s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/ros2_ws/src/basics_ros2_multithreading'
+[14.042s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[14.042s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[14.049s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/ros2_ws/src/topics_quiz' with build type 'ament_cmake'
+[14.049s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/ros2_ws/src/topics_quiz'
+[14.049s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[14.049s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[14.063s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/custom_interfaces -- -j8 -l8
+[14.176s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/basics_ros2_multithreading': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/basics_ros2_multithreading -- -j8 -l8
+[14.178s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/topics_quiz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake /home/user/ros2_ws/src/topics_quiz -DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/topics_quiz
+[17.566s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/custom_interfaces -- -j8 -l8
+[17.665s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/custom_interfaces
+[17.724s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(custom_interfaces)
+[17.726s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/custom_interfaces
+[17.737s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/custom_interfaces' for CMake module files
+[17.738s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/custom_interfaces' for CMake config files
+[17.738s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'cmake_prefix_path')
+[17.738s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.ps1'
+[17.740s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.dsv'
+[17.741s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.sh'
+[17.742s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/custom_interfaces/lib'
+[17.742s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'ld_library_path_lib')
+[17.743s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.ps1'
+[17.744s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.dsv'
+[17.744s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.sh'
+[17.745s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/custom_interfaces/bin'
+[17.745s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/custom_interfaces/lib/pkgconfig/custom_interfaces.pc'
+[17.746s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/custom_interfaces/lib/python3.10/site-packages'
+[17.746s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/custom_interfaces/bin'
+[17.746s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.ps1'
+[17.748s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.dsv'
+[17.749s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.sh'
+[17.750s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.bash'
+[17.752s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.zsh'
+[17.753s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/custom_interfaces/share/colcon-core/packages/custom_interfaces)
+[17.755s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/basics_ros2_multithreading' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/basics_ros2_multithreading -- -j8 -l8
+[17.813s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/basics_ros2_multithreading': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/basics_ros2_multithreading
+[17.824s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(basics_ros2_multithreading)
+[17.824s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/basics_ros2_multithreading' for CMake module files
+[17.825s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/basics_ros2_multithreading' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/basics_ros2_multithreading
+[17.825s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/basics_ros2_multithreading' for CMake config files
+[17.825s] Level 1:colcon.colcon_core.shell:create_environment_hook('basics_ros2_multithreading', 'cmake_prefix_path')
+[17.826s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/hook/cmake_prefix_path.ps1'
+[17.826s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/hook/cmake_prefix_path.dsv'
+[17.827s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/hook/cmake_prefix_path.sh'
+[17.827s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/basics_ros2_multithreading/lib'
+[17.827s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/basics_ros2_multithreading/bin'
+[17.827s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/basics_ros2_multithreading/lib/pkgconfig/basics_ros2_multithreading.pc'
+[17.828s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/basics_ros2_multithreading/lib/python3.10/site-packages'
+[17.828s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/basics_ros2_multithreading/bin'
+[17.828s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/package.ps1'
+[17.829s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/package.dsv'
+[17.829s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/package.sh'
+[17.829s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/package.bash'
+[17.830s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/package.zsh'
+[17.830s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/basics_ros2_multithreading/share/colcon-core/packages/basics_ros2_multithreading)
+[17.855s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(custom_interfaces)
+[17.855s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/custom_interfaces' for CMake module files
+[17.856s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/custom_interfaces' for CMake config files
+[17.856s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'cmake_prefix_path')
+[17.856s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.ps1'
+[17.857s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.dsv'
+[17.857s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.sh'
+[17.858s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/custom_interfaces/lib'
+[17.858s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'ld_library_path_lib')
+[17.858s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.ps1'
+[17.858s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.dsv'
+[17.859s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.sh'
+[17.859s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/custom_interfaces/bin'
+[17.859s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/custom_interfaces/lib/pkgconfig/custom_interfaces.pc'
+[17.860s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/custom_interfaces/lib/python3.10/site-packages'
+[17.860s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/custom_interfaces/bin'
+[17.860s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.ps1'
+[17.861s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.dsv'
+[17.861s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.sh'
+[17.862s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.bash'
+[17.862s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/custom_interfaces/share/custom_interfaces/package.zsh'
+[17.862s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/custom_interfaces/share/colcon-core/packages/custom_interfaces)
+[17.863s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/ros2_ws/src/mars_rover_systems' with build type 'ament_cmake'
+[17.863s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/ros2_ws/src/mars_rover_systems'
+[17.863s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[17.863s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[17.880s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/mars_rover_systems': CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/custom_interfaces:/home/simulations/ros2_sims_ws/install/tracetools:/home/simulations/ros2_sims_ws/install/test_tracetools:/home/simulations/ros2_sims_ws/install/ros2_callback_visualiser:/home/simulations/ros2_sims_ws/install/rclpy:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins:/home/simulations/ros2_sims_ws/install/leo_description:/home/user/ros2_ws/install/mars_rover_systems:/home/user/ros2_ws/install/basics_ros2_multithreading:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description LD_LIBRARY_PATH=/home/user/ros2_ws/install/custom_interfaces/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/tracetools/lib:/home/simulations/ros2_sims_ws/install/rclpy/lib:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins/lib:/home/simulations/ros2_sims_ws/install/leo_description/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/mars_rover_systems -- -j8 -l8
+[17.890s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(basics_ros2_multithreading)
+[17.890s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/basics_ros2_multithreading' for CMake module files
+[17.891s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/basics_ros2_multithreading' for CMake config files
+[17.891s] Level 1:colcon.colcon_core.shell:create_environment_hook('basics_ros2_multithreading', 'cmake_prefix_path')
+[17.891s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/hook/cmake_prefix_path.ps1'
+[17.892s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/hook/cmake_prefix_path.dsv'
+[17.892s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/hook/cmake_prefix_path.sh'
+[17.892s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/basics_ros2_multithreading/lib'
+[17.892s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/basics_ros2_multithreading/bin'
+[17.893s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/basics_ros2_multithreading/lib/pkgconfig/basics_ros2_multithreading.pc'
+[17.893s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/basics_ros2_multithreading/lib/python3.10/site-packages'
+[17.894s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/basics_ros2_multithreading/bin'
+[17.894s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/package.ps1'
+[17.894s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/package.dsv'
+[17.895s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/package.sh'
+[17.895s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/package.bash'
+[17.895s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/basics_ros2_multithreading/share/basics_ros2_multithreading/package.zsh'
+[17.896s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/basics_ros2_multithreading/share/colcon-core/packages/basics_ros2_multithreading)
+[18.064s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/mars_rover_systems' returned '0': CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/custom_interfaces:/home/simulations/ros2_sims_ws/install/tracetools:/home/simulations/ros2_sims_ws/install/test_tracetools:/home/simulations/ros2_sims_ws/install/ros2_callback_visualiser:/home/simulations/ros2_sims_ws/install/rclpy:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins:/home/simulations/ros2_sims_ws/install/leo_description:/home/user/ros2_ws/install/mars_rover_systems:/home/user/ros2_ws/install/basics_ros2_multithreading:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description LD_LIBRARY_PATH=/home/user/ros2_ws/install/custom_interfaces/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/tracetools/lib:/home/simulations/ros2_sims_ws/install/rclpy/lib:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins/lib:/home/simulations/ros2_sims_ws/install/leo_description/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/mars_rover_systems -- -j8 -l8
+[18.132s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/mars_rover_systems': CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/custom_interfaces:/home/simulations/ros2_sims_ws/install/tracetools:/home/simulations/ros2_sims_ws/install/test_tracetools:/home/simulations/ros2_sims_ws/install/ros2_callback_visualiser:/home/simulations/ros2_sims_ws/install/rclpy:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins:/home/simulations/ros2_sims_ws/install/leo_description:/home/user/ros2_ws/install/mars_rover_systems:/home/user/ros2_ws/install/basics_ros2_multithreading:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description LD_LIBRARY_PATH=/home/user/ros2_ws/install/custom_interfaces/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/tracetools/lib:/home/simulations/ros2_sims_ws/install/rclpy/lib:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins/lib:/home/simulations/ros2_sims_ws/install/leo_description/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/mars_rover_systems
+[18.142s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mars_rover_systems)
+[18.142s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/mars_rover_systems' for CMake module files
+[18.143s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/mars_rover_systems' returned '0': CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/custom_interfaces:/home/simulations/ros2_sims_ws/install/tracetools:/home/simulations/ros2_sims_ws/install/test_tracetools:/home/simulations/ros2_sims_ws/install/ros2_callback_visualiser:/home/simulations/ros2_sims_ws/install/rclpy:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins:/home/simulations/ros2_sims_ws/install/leo_description:/home/user/ros2_ws/install/mars_rover_systems:/home/user/ros2_ws/install/basics_ros2_multithreading:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description LD_LIBRARY_PATH=/home/user/ros2_ws/install/custom_interfaces/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/tracetools/lib:/home/simulations/ros2_sims_ws/install/rclpy/lib:/home/simulations/ros2_sims_ws/install/leo_gazebo_plugins/lib:/home/simulations/ros2_sims_ws/install/leo_description/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/mars_rover_systems
+[18.143s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/mars_rover_systems' for CMake config files
+[18.144s] Level 1:colcon.colcon_core.shell:create_environment_hook('mars_rover_systems', 'cmake_prefix_path')
+[18.144s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/hook/cmake_prefix_path.ps1'
+[18.144s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/hook/cmake_prefix_path.dsv'
+[18.145s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/hook/cmake_prefix_path.sh'
+[18.145s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/mars_rover_systems/lib'
+[18.145s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/mars_rover_systems/bin'
+[18.145s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/mars_rover_systems/lib/pkgconfig/mars_rover_systems.pc'
+[18.145s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/mars_rover_systems/lib/python3.10/site-packages'
+[18.146s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/mars_rover_systems/bin'
+[18.146s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/package.ps1'
+[18.146s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/package.dsv'
+[18.147s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/package.sh'
+[18.147s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/package.bash'
+[18.147s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/package.zsh'
+[18.148s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/mars_rover_systems/share/colcon-core/packages/mars_rover_systems)
+[18.214s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mars_rover_systems)
+[18.214s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/mars_rover_systems' for CMake module files
+[18.215s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/mars_rover_systems' for CMake config files
+[18.215s] Level 1:colcon.colcon_core.shell:create_environment_hook('mars_rover_systems', 'cmake_prefix_path')
+[18.216s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/hook/cmake_prefix_path.ps1'
+[18.216s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/hook/cmake_prefix_path.dsv'
+[18.216s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/hook/cmake_prefix_path.sh'
+[18.217s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/mars_rover_systems/lib'
+[18.217s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/mars_rover_systems/bin'
+[18.217s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/mars_rover_systems/lib/pkgconfig/mars_rover_systems.pc'
+[18.217s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/mars_rover_systems/lib/python3.10/site-packages'
+[18.217s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/mars_rover_systems/bin'
+[18.218s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/package.ps1'
+[18.218s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/package.dsv'
+[18.219s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/package.sh'
+[18.219s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/package.bash'
+[18.219s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/mars_rover_systems/share/mars_rover_systems/package.zsh'
+[18.220s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/mars_rover_systems/share/colcon-core/packages/mars_rover_systems)
+[34.670s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/topics_quiz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake /home/user/ros2_ws/src/topics_quiz -DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/topics_quiz
+[34.671s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/topics_quiz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/topics_quiz -- -j8 -l8
+[34.719s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/topics_quiz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/topics_quiz -- -j8 -l8
+[34.753s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/topics_quiz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/topics_quiz
+[34.767s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(topics_quiz)
+[34.767s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/topics_quiz' for CMake module files
+[34.768s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/topics_quiz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/topics_quiz
+[34.768s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/topics_quiz' for CMake config files
+[34.769s] Level 1:colcon.colcon_core.shell:create_environment_hook('topics_quiz', 'cmake_prefix_path')
+[34.769s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/topics_quiz/share/topics_quiz/hook/cmake_prefix_path.ps1'
+[34.769s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/topics_quiz/share/topics_quiz/hook/cmake_prefix_path.dsv'
+[34.770s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/topics_quiz/share/topics_quiz/hook/cmake_prefix_path.sh'
+[34.770s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/topics_quiz/bin'
+[34.771s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/topics_quiz/lib/pkgconfig/topics_quiz.pc'
+[34.771s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/topics_quiz/lib/python3.10/site-packages'
+[34.771s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/topics_quiz/bin'
+[34.772s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/topics_quiz/share/topics_quiz/package.ps1'
+[34.772s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/topics_quiz/share/topics_quiz/package.dsv'
+[34.773s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/topics_quiz/share/topics_quiz/package.sh'
+[34.773s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/topics_quiz/share/topics_quiz/package.bash'
+[34.773s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/topics_quiz/share/topics_quiz/package.zsh'
+[34.774s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/topics_quiz/share/colcon-core/packages/topics_quiz)
+[34.809s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(topics_quiz)
+[34.809s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/topics_quiz' for CMake module files
+[34.810s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/topics_quiz' for CMake config files
+[34.810s] Level 1:colcon.colcon_core.shell:create_environment_hook('topics_quiz', 'cmake_prefix_path')
+[34.810s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/topics_quiz/share/topics_quiz/hook/cmake_prefix_path.ps1'
+[34.811s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/topics_quiz/share/topics_quiz/hook/cmake_prefix_path.dsv'
+[34.811s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/topics_quiz/share/topics_quiz/hook/cmake_prefix_path.sh'
+[34.811s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/topics_quiz/bin'
+[34.811s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/topics_quiz/lib/pkgconfig/topics_quiz.pc'
+[34.812s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/topics_quiz/lib/python3.10/site-packages'
+[34.812s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/topics_quiz/bin'
+[34.812s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/topics_quiz/share/topics_quiz/package.ps1'
+[34.813s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/topics_quiz/share/topics_quiz/package.dsv'
+[34.813s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/topics_quiz/share/topics_quiz/package.sh'
+[34.814s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/topics_quiz/share/topics_quiz/package.bash'
+[34.814s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/topics_quiz/share/topics_quiz/package.zsh'
+[34.815s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/topics_quiz/share/colcon-core/packages/topics_quiz)
+[34.815s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[34.815s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[34.816s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[34.816s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[35.574s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[35.574s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[35.574s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[35.574s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[35.577s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[35.577s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[35.578s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/ros2_ws/install/local_setup.ps1'
+[35.580s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/user/ros2_ws/install/_local_setup_util_ps1.py'
+[35.582s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/ros2_ws/install/setup.ps1'
+[35.584s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/ros2_ws/install/local_setup.sh'
+[35.585s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/user/ros2_ws/install/_local_setup_util_sh.py'
+[35.585s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/ros2_ws/install/setup.sh'
+[35.587s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/ros2_ws/install/local_setup.bash'
+[35.588s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/ros2_ws/install/setup.bash'
+[35.590s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/ros2_ws/install/local_setup.zsh'
+[35.719s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/ros2_ws/install/setup.zsh'

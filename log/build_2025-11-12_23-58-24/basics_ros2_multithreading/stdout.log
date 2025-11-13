@@ -1,0 +1,11 @@
+[35m[1mConsolidate compiler generated dependencies of target function[0m
+[35m[1mConsolidate compiler generated dependencies of target callback_spinonce_function[0m
+[35m[1mConsolidate compiler generated dependencies of target callback_function[0m
+[35m[1mConsolidate compiler generated dependencies of target function2[0m
+[35m[1mConsolidate compiler generated dependencies of target plant_detector[0m
+[  8%] [32mBuilding CXX object CMakeFiles/plant_detector_multithreading.dir/src/plant_detector_multithreading.cpp.o[0m
+[ 58%] Built target callback_spinonce_function
+[ 58%] Built target callback_function
+[ 58%] Built target function2
+[ 75%] Built target function
+[ 91%] Built target plant_detector

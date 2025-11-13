@@ -1,0 +1,39 @@
+[0.015s] Invoking command in '/home/user/ros2_ws/build/mars_rover_systems': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/mars_rover_systems -- -j8 -l8
+[0.039s] -- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.170s] -- Found rclcpp: 16.0.8 (/opt/ros/humble/share/rclcpp/cmake)
+[0.204s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.207s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.213s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.225s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.241s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.302s] -- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.303s] -- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.485s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.658s] -- Found sensor_msgs: 4.2.3 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.816s] -- Found ament_lint_auto: 0.12.10 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.887s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.887s] -- Configured cppcheck include dirs: 
+[0.887s] -- Configured cppcheck exclude dirs and/or files: 
+[0.888s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.889s] -- Added test 'lint_cmake' to check CMake code style
+[0.890s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.890s] -- Added test 'uncrustify' to check C / C++ code style
+[0.890s] -- Configured uncrustify additional arguments: 
+[0.890s] -- Added test 'xmllint' to check XML markup files
+[0.891s] -- Configuring done
+[0.906s] -- Generating done
+[0.909s] -- Build files have been written to: /home/user/ros2_ws/build/mars_rover_systems
+[0.938s] [35m[1mConsolidate compiler generated dependencies of target heartbeat_executable[0m
+[0.938s] [35m[1mConsolidate compiler generated dependencies of target heartbeat_executable_node[0m
+[0.944s] [ 16%] [32mBuilding CXX object CMakeFiles/subscriber_obstacle_detector_executable.dir/src/subscriber_obstacle_detector.cpp.o[0m
+[0.954s] [01m[K/home/user/ros2_ws/src/mars_rover_systems/src/subscriber_obstacle_detector.cpp:2:10:[m[K [01;31m[Kfatal error: [m[Ksensor_msgs/msg/laser_scan.hpp: No such file or directory
+[0.954s]     2 | #include [01;31m[K"sensor_msgs/msg/laser_scan.hpp"[m[K
+[0.955s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.955s] compilation terminated.
+[0.956s] gmake[2]: *** [CMakeFiles/subscriber_obstacle_detector_executable.dir/build.make:76: CMakeFiles/subscriber_obstacle_detector_executable.dir/src/subscriber_obstacle_detector.cpp.o] Error 1
+[0.956s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/subscriber_obstacle_detector_executable.dir/all] Error 2
+[0.956s] gmake[1]: *** Waiting for unfinished jobs....
+[0.962s] [ 50%] Built target heartbeat_executable_node
+[0.963s] [ 83%] Built target heartbeat_executable
+[0.965s] gmake: *** [Makefile:146: all] Error 2
+[0.966s] Invoked command in '/home/user/ros2_ws/build/mars_rover_systems' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/mars_rover_systems -- -j8 -l8

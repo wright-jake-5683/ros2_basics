@@ -1,0 +1,45 @@
+[0.016s] Invoking command in '/home/user/ros2_ws/build/mars_rover_systems': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/mars_rover_systems -- -j8 -l8
+[0.040s] -- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.171s] -- Found rclcpp: 16.0.8 (/opt/ros/humble/share/rclcpp/cmake)
+[0.204s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.207s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.213s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.225s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.242s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.301s] -- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.303s] -- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.481s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.647s] -- Found sensor_msgs: 4.2.3 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.782s] -- Found ament_lint_auto: 0.12.10 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.855s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.855s] -- Configured cppcheck include dirs: 
+[0.855s] -- Configured cppcheck exclude dirs and/or files: 
+[0.855s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.856s] -- Added test 'lint_cmake' to check CMake code style
+[0.856s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.857s] -- Added test 'uncrustify' to check C / C++ code style
+[0.857s] -- Configured uncrustify additional arguments: 
+[0.857s] -- Added test 'xmllint' to check XML markup files
+[0.858s] -- Configuring done
+[0.877s] -- Generating done
+[0.879s] -- Build files have been written to: /home/user/ros2_ws/build/mars_rover_systems
+[0.909s] [35m[1mConsolidate compiler generated dependencies of target heartbeat_executable[0m
+[0.910s] [35m[1mConsolidate compiler generated dependencies of target heartbeat_executable_node[0m
+[0.910s] [35m[1mConsolidate compiler generated dependencies of target subscriber_obstacle_detector_executable[0m
+[0.919s] [ 12%] [32mBuilding CXX object CMakeFiles/publish_mars_rover_move_executable.dir/src/publish_mars_rover_move.cpp.o[0m
+[0.934s] [ 37%] Built target heartbeat_executable
+[0.935s] [ 87%] Built target heartbeat_executable_node
+[0.935s] [ 87%] Built target subscriber_obstacle_detector_executable
+[3.387s] [01m[K/home/user/ros2_ws/src/mars_rover_systems/src/publish_mars_rover_move.cpp:57:2:[m[K [01;31m[Kerror: [m[Kexpected '[01m[K}[m[K' at end of input
+[3.387s]    57 | }
+[3.387s]       |  [01;31m[K^[m[K
+[3.387s] [01m[K/home/user/ros2_ws/src/mars_rover_systems/src/publish_mars_rover_move.cpp:7:1:[m[K [01;36m[Knote: [m[Kto match this '[01m[K{[m[K'
+[3.387s]     7 | [01;36m[K{[m[K
+[3.387s]       | [01;36m[K^[m[K
+[3.402s] [01m[K/home/user/ros2_ws/src/mars_rover_systems/src/publish_mars_rover_move.cpp:57:2:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id at end of input
+[3.402s]    57 | }
+[3.402s]       |  [01;31m[K^[m[K
+[4.091s] gmake[2]: *** [CMakeFiles/publish_mars_rover_move_executable.dir/build.make:76: CMakeFiles/publish_mars_rover_move_executable.dir/src/publish_mars_rover_move.cpp.o] Error 1
+[4.092s] gmake[1]: *** [CMakeFiles/Makefile2:221: CMakeFiles/publish_mars_rover_move_executable.dir/all] Error 2
+[4.092s] gmake: *** [Makefile:146: all] Error 2
+[4.094s] Invoked command in '/home/user/ros2_ws/build/mars_rover_systems' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/tracetools_test:/home/simulations/ros2_sims_ws/install/tracetools_launch:/home/simulations/ros2_sims_ws/install/ros2trace:/home/simulations/ros2_sims_ws/install/tracetools_trace:/home/simulations/ros2_sims_ws/install/ros2trace_analysis:/home/simulations/ros2_sims_ws/install/tracetools_analysis:/home/simulations/ros2_sims_ws/install/tracetools_read:/home/simulations/ros2_sims_ws/install/test_tracetools_launch:/opt/ros/humble:/home/simulations/ros2_sims_ws/install/robot_description _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/mars_rover_systems -- -j8 -l8

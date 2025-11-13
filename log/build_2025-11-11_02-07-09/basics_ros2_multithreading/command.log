@@ -1,0 +1,2 @@
+Invoking command in '/home/user/ros2_ws/build/basics_ros2_multithreading': _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/basics_ros2_multithreading -- -j8 -l8
+Invoked command in '/home/user/ros2_ws/build/basics_ros2_multithreading' returned '2': _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/basics_ros2_multithreading -- -j8 -l8
